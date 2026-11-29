@@ -3,11 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nutri-Fit — Musculation et nutrition réunies sur iPhone et Apple Watch</title>
-<meta name="description" content="Nutri-Fit relie vos séances de musculation et votre alimentation en un seul chiffre : mangé − dépensé = balance. Séances guidées, journal alimentaire, Apple Watch, sans compte ni publicité.">
+<title>Nutri-Fit — Carnet de musculation &amp; compteur de calories sur iPhone et Apple Watch</title>
+<meta name="description" content="Nutri-Fit relie vos séances de musculation et votre alimentation en un seul chiffre : mangé − dépensé = balance. Séances guidées, scanner code-barres, Apple Watch, sans compte ni publicité.">
+<link rel="canonical" href="https://hafidnes.github.io/nutri-fit-site/">
+<link rel="alternate" hreflang="fr" href="https://hafidnes.github.io/nutri-fit-site/">
+<link rel="alternate" hreflang="en" href="https://hafidnes.github.io/nutri-fit-site/en/">
+<link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/nutri-fit-site/">
 <meta property="og:title" content="Nutri-Fit — Mangé − dépensé = balance">
-<meta property="og:description" content="Vos séances et vos repas dans un seul bilan, sur iPhone et Apple Watch. Sans compte, sans publicité.">
+<meta property="og:description" content="Carnet de musculation et journal alimentaire dans un seul bilan, sur iPhone et Apple Watch. Sans compte, sans publicité.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://hafidnes.github.io/nutri-fit-site/">
+<meta property="og:site_name" content="Nutri-Fit">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:image" content="https://hafidnes.github.io/nutri-fit-site/assets/partage.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6804208154">
@@ -15,6 +23,48 @@
 <meta name="theme-color" content="#0c1311" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="assets/touch-icon.png">
 <link rel="apple-touch-icon" href="assets/touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Nutri-Fit",
+      "alternateName": "Deficit Lab",
+      "operatingSystem": "iOS 17+, watchOS",
+      "applicationCategory": "HealthApplication",
+      "inLanguage": ["fr", "en", "de", "es", "it", "pt"],
+      "description": "Carnet de musculation et compteur de calories iPhone avec compagnon Apple Watch : mangé − dépensé = balance. Scanner code-barres, Live Activity, sans compte ni publicité.",
+      "downloadUrl": "https://apps.apple.com/app/id6804208154",
+      "screenshot": "https://hafidnes.github.io/nutri-fit-site/assets/partage.jpg",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Abdelhafid Younes"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"Nutri-Fit est-elle gratuite ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Vos séances, votre journal alimentaire, la balance, l'Apple Watch, vos records et l'export de vos données sont gratuits, sans limite de temps. Nutri-Fit Premium est un abonnement facultatif avec essai gratuit qui ajoute les analyses."}},
+        {"@type":"Question","name":"Comment la balance est-elle calculée ?","acceptedAnswer":{"@type":"Answer","text":"C'est la différence entre ce que vous avez mangé, d'après votre journal, et votre dépense estimée de la journée, avec les calories actives d'Apple Santé si vous l'autorisez."}},
+        {"@type":"Question","name":"D'où viennent les valeurs nutritionnelles ?","acceptedAnswer":{"@type":"Answer","text":"D'un catalogue intégré à l'app pour les aliments courants, et de la base ouverte Open Food Facts pour les recherches en ligne et les codes-barres."}},
+        {"@type":"Question","name":"Ai-je besoin d'une Apple Watch ?","acceptedAnswer":{"@type":"Answer","text":"Non. Tout fonctionne sur l'iPhone seul. La montre ajoute le suivi de la séance au poignet et une complication pour vos cadrans."}},
+        {"@type":"Question","name":"Nutri-Fit existe-t-elle sur iPad ou sur Mac ?","acceptedAnswer":{"@type":"Answer","text":"Nutri-Fit est conçue pour l'iPhone, avec iOS 17 ou une version ultérieure, et pour l'Apple Watch."}},
+        {"@type":"Question","name":"J'ai changé d'iPhone, comment retrouver Premium ?","acceptedAnswer":{"@type":"Answer","text":"Ouvrez les Réglages de Nutri-Fit, puis Nutri-Fit Premium, et touchez Restaurer mes achats."}},
+        {"@type":"Question","name":"Comment résilier l'abonnement ?","acceptedAnswer":{"@type":"Answer","text":"Depuis l'écran Nutri-Fit Premium, touchez Gérer mon abonnement, ou passez par l'app Réglages de l'iPhone, votre nom, puis Abonnements."}},
+        {"@type":"Question","name":"Est-ce que mes données partent quelque part ?","acceptedAnswer":{"@type":"Answer","text":"Vos repas, séances et pesées restent sur votre appareil. Les recherches et codes-barres sont envoyés à Open Food Facts, l'abonnement est vérifié par RevenueCat, et les diagnostics PostHog et Sentry sont désactivés par défaut."}},
+        {"@type":"Question","name":"Comment sauvegarder ou exporter mes données ?","acceptedAnswer":{"@type":"Answer","text":"Dans Réglages, Données et confidentialité, puis Sauvegarde & restauration, vous pouvez exporter une copie JSON ou CSV et restaurer une sauvegarde locale."}},
+        {"@type":"Question","name":"Nutri-Fit remplace-t-elle un suivi médical ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les calories, la dépense et la balance sont des estimations destinées à vous repérer."}}
+      ]
+    }
+  ]
+}
+</script>
 <style>
   :root{
     color-scheme: light dark;
@@ -252,22 +302,23 @@
       <a href="#nutrition">Nutrition</a>
       <a href="#premium">Premium</a>
       <a href="#questions">Questions</a>
+      <a href="en/" lang="en" aria-label="English version — Deficit Lab">EN</a>
     </div>
-    <a class="btn small" href="https://apps.apple.com/fr/app/nutri-fit-musculation/id6804208154">Télécharger</a>
+    <a class="btn small" href="https://apps.apple.com/app/id6804208154">Télécharger</a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <span class="eyebrow">Musculation et nutrition</span>
+      <span class="eyebrow">Carnet de musculation &amp; compteur de calories iPhone</span>
       <h1>Mangé − dépensé <span class="eq">= <span class="hl">balance.</span></span></h1>
       <p class="lead">Nutri-Fit relie vos séances de musculation et votre assiette en un seul chiffre, lisible d'un regard sur votre iPhone et votre Apple&nbsp;Watch.</p>
-      <a class="btn" href="https://apps.apple.com/fr/app/nutri-fit-musculation/id6804208154">
+      <a class="btn" href="https://apps.apple.com/app/id6804208154">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.21 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.7.71 2.87.69 1.19-.02 1.94-1.08 2.66-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.34-3.54ZM14.2 6.1c.61-.74 1.02-1.77.91-2.8-.88.04-1.94.59-2.57 1.33-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.23Z"/></svg>
         Télécharger sur l'App&nbsp;Store
       </a>
-      <p class="meta">Gratuit, Premium facultatif · iPhone et Apple&nbsp;Watch · iOS&nbsp;17 ou version ultérieure</p>
+      <p class="meta">Gratuit, essai Premium 7&nbsp;jours (mensuel) ou 14&nbsp;jours (annuel) · iPhone et Apple&nbsp;Watch · iOS&nbsp;17+</p>
     </div>
 
     <div class="stage" role="img" aria-label="Démonstration animée : l'onglet Nutrition se remplit au fil des repas de la journée, et la balance du jour se met à jour.">
@@ -383,9 +434,9 @@
       <h2>Un journal alimentaire qui va vite.</h2>
       <p class="sub">Noter un repas ne devrait pas prendre plus de temps que de le manger.</p>
       <ul class="list">
-        <li><span><b>Scannez un code-barres.</b> Les valeurs nutritionnelles viennent de la base ouverte Open&nbsp;Food&nbsp;Facts.</span></li>
-        <li><span><b>Un catalogue intégré.</b> Les aliments courants sont dans l'app, illustrés, disponibles sans connexion.</span></li>
-        <li><span><b>Vos aliments récents à portée de main.</b> Ce que vous mangez souvent se rajoute en quelques touches.</span></li>
+        <li><span><b>Scannez un code-barres.</b> Lecture rapide avec fiche produit, Nutri-Score, portion du fabricant et mémoire hors connexion grâce à Open&nbsp;Food&nbsp;Facts.</span></li>
+        <li><span><b>Un catalogue intégré.</b> Les aliments courants sont dans l'app, illustrés, disponibles sans connexion, avec création libre d'aliments.</span></li>
+        <li><span><b>Vos aliments récents à portée de main.</b> Ce que vous mangez souvent se rajoute en une touche.</span></li>
         <li><span><b>Une zone plutôt qu'un chiffre.</b> Votre objectif devient une fourchette de calories, et l'app vous dit ce qu'il reste à manger pour finir dedans. Protéines, glucides et lipides, hydratation et poids sont suivis à côté.</span></li>
         <li><span><b>Apple Santé, si vous le souhaitez.</b> Séances, repas, eau et pesées peuvent y être enregistrés.</span></li>
       </ul>
@@ -417,13 +468,13 @@
       </div>
       <div class="feat reveal">
         <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2.2"/><rect x="13" y="3" width="8" height="8" rx="2.2"/><rect x="3" y="13" width="18" height="8" rx="2.2"/></svg></div>
-        <h3>Widgets</h3>
-        <p>«&nbsp;Balance du jour&nbsp;» et «&nbsp;Séance du jour&nbsp;», sur l'écran d'accueil comme sur l'écran verrouillé.</p>
+        <h3>Widgets &amp; Centre de contrôle</h3>
+        <p>«&nbsp;Balance du jour&nbsp;», «&nbsp;Séance du jour&nbsp;» et «&nbsp;+ 1 verre d'eau&nbsp;», sur l'écran d'accueil, l'écran verrouillé et le Centre de contrôle.</p>
       </div>
       <div class="feat reveal">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
         <h3>Activité en direct</h3>
-        <p>Le décompte du repos et l'exercice à suivre restent affichés sur l'écran verrouillé pendant la séance.</p>
+        <p>Ajustez charge et répétitions, validez la série et suivez le repos directement sur l'écran verrouillé et la Dynamic Island.</p>
       </div>
       <div class="feat reveal">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"/></svg></div>
@@ -571,7 +622,7 @@
     <img src="assets/icon.png" alt="Icône de Nutri-Fit" width="84" height="84" loading="lazy">
     <h2>Votre effort guide <span class="hl">votre assiette.</span></h2>
     <p>Lancez une première séance, notez un premier repas&nbsp;: la balance fait le reste.</p>
-    <a class="btn" href="https://apps.apple.com/fr/app/nutri-fit-musculation/id6804208154">Télécharger sur l'App&nbsp;Store</a>
+    <a class="btn" href="https://apps.apple.com/app/id6804208154">Télécharger sur l'App&nbsp;Store</a>
   </div>
 </section>
 

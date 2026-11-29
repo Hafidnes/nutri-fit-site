@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hafidnes.github.io/nutri-fit-site/sitemap.xml
