@@ -79,6 +79,9 @@
   .shot img{width:100%;height:auto;border-radius:1rem;display:block;box-shadow:0 12px 30px rgba(0,0,0,.35)}
   .shot figcaption{margin-top:.7rem;font-size:.86rem;font-weight:600;color:var(--ink-2)}
 
+  /* langs-responsive-fix */
+  @media (max-width:900px){nav .wrap{gap:.6rem} nav .langs{margin-left:auto} nav .btn{margin-left:0}}
+  @media (max-width:520px){nav .btn.small{display:none}}
 </style>
 </head>
 <body>
@@ -88,8 +91,8 @@
     <div class="links">
       <a href="#features">Funktionen</a>
       <a href="#premium">Premium</a>
-      <span class="langs" aria-label="Languages"><a href="../" lang="fr">FR</a><a href="../en/" lang="en">EN</a><a href="../es/" lang="es">ES</a><a href="../de/" lang="de" class="cur" aria-current="page">DE</a><a href="../it/" lang="it">IT</a><a href="../pt/" lang="pt">PT</a></span>
     </div>
+    <span class="langs" aria-label="Languages"><a href="../" lang="fr">FR</a><a href="../en/" lang="en">EN</a><a href="../es/" lang="es">ES</a><a href="../de/" lang="de" class="cur" aria-current="page">DE</a><a href="../it/" lang="it">IT</a><a href="../pt/" lang="pt">PT</a></span>
     <a class="btn small" href="https://apps.apple.com/app/id6804208154">Laden</a>
   </div>
 </nav>

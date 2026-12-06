@@ -287,6 +287,9 @@
   .trust span{display:inline-flex;align-items:center;gap:.35rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .75rem;font-size:.82rem;font-weight:600;color:var(--ink-2)}
   @media (max-width:740px){.langs{margin-left:auto}}
 
+  /* langs-responsive-fix */
+  @media (max-width:900px){nav .wrap{gap:.6rem} nav .langs{margin-left:auto} nav .btn{margin-left:0}}
+  @media (max-width:520px){nav .btn.small{display:none}}
 </style>
 </head>
 <body>
@@ -300,8 +303,8 @@
       <a href="#nutrition">Nutrition</a>
       <a href="#premium">Premium</a>
       <a href="#faq">FAQ</a>
-      <span class="langs" aria-label="Languages"><a href="../" lang="fr">FR</a><a href="../en/" lang="en" class="cur" aria-current="page">EN</a><a href="../es/" lang="es">ES</a><a href="../de/" lang="de">DE</a><a href="../it/" lang="it">IT</a><a href="../pt/" lang="pt">PT</a></span>
     </div>
+    <span class="langs" aria-label="Languages"><a href="../" lang="fr">FR</a><a href="../en/" lang="en" class="cur" aria-current="page">EN</a><a href="../es/" lang="es">ES</a><a href="../de/" lang="de">DE</a><a href="../it/" lang="it">IT</a><a href="../pt/" lang="pt">PT</a></span>
     <a class="btn small" href="https://apps.apple.com/app/id6804208154">Download</a>
   </div>
 </nav>
