@@ -1,83 +1,291 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0c1311">
 <title>Nutri-Fit — Scheda palestra e contacalorie per iPhone e Apple Watch</title>
-<meta name="description" content="Perdi grasso o metti massa senza andare a tentoni: allenamenti, calorie, macro e data stimata del tuo obiettivo in un’unica app — senza account né pubblicità.">
+<meta name="description" content="Nutri-Fit unisce allenamenti e alimentazione in un solo numero: assunte − bruciate = bilancio. Senza account né pubblicità.">
 <link rel="canonical" href="https://hafidnes.github.io/nutri-fit-site/it/">
 <link rel="alternate" hreflang="fr" href="https://hafidnes.github.io/nutri-fit-site/">
-<link rel="alternate" hreflang="en" href="https://hafidnes.github.io/nutri-fit-site/en/">
+<link rel="alternate" hreflang="it" href="https://hafidnes.github.io/nutri-fit-site/it/">
 <link rel="alternate" hreflang="es" href="https://hafidnes.github.io/nutri-fit-site/es/">
 <link rel="alternate" hreflang="de" href="https://hafidnes.github.io/nutri-fit-site/de/">
 <link rel="alternate" hreflang="it" href="https://hafidnes.github.io/nutri-fit-site/it/">
 <link rel="alternate" hreflang="pt" href="https://hafidnes.github.io/nutri-fit-site/pt/">
 <link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/nutri-fit-site/">
 <meta property="og:title" content="Nutri-Fit — Scheda palestra e contacalorie per iPhone e Apple Watch">
-<meta property="og:description" content="Perdi grasso o metti massa senza andare a tentoni: allenamenti, calorie, macro e data stimata del tuo obiettivo in un’unica app — senza account né pubblicità.">
+<meta property="og:description" content="Nutri-Fit unisce allenamenti e alimentazione in un solo numero: assunte − bruciate = bilancio. Senza account né pubblicità.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hafidnes.github.io/nutri-fit-site/it/">
+<meta property="og:site_name" content="Deficit Lab">
 <meta property="og:locale" content="it_IT">
-<meta property="og:image" content="https://hafidnes.github.io/nutri-fit-site/assets/og.png">
-<link rel="icon" type="image/png" href="../assets/icon.png">
-<link rel="apple-touch-icon" href="../assets/icon.png">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:image" content="https://hafidnes.github.io/nutri-fit-site/assets/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6804208154">
+<meta name="theme-color" content="#f4f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1311" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/touch-icon.png">
+<link rel="apple-touch-icon" href="../assets/touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Deficit Lab",
+      "alternateName": "Nutri-Fit",
+      "operatingSystem": "iOS 17+, watchOS",
+      "applicationCategory": "HealthApplication",
+      "inLanguage": ["en", "fr", "de", "es", "it", "pt"],
+      "description": "Workout log, food diary, and protein & calorie tracker for iPhone and Apple Watch: eaten − burned = balance. Barcode scanner, Lock Screen Live Activity, no account and no ads.",
+      "downloadUrl": "https://apps.apple.com/app/id6804208154",
+      "screenshot": "https://hafidnes.github.io/nutri-fit-site/assets/partage.jpg",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Abdelhafid Younes"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"Is Deficit Lab free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your workouts, food diary, energy balance, Apple Watch app, personal records and data export are free with no time limit. Deficit Lab Premium is optional (7-day free trial on Yearly, flexible Monthly, or one-time Lifetime access) and adds dated goal projection and deeper analytics."}},
+        {"@type":"Question","name":"How is the energy balance calculated?","acceptedAnswer":{"@type":"Answer","text":"It is the difference between what you ate in your food diary and your estimated daily expenditure, including active calories read from Apple Health if you grant permission."}},
+        {"@type":"Question","name":"Where do nutrition facts come from?","acceptedAnswer":{"@type":"Answer","text":"From a built-in catalog for everyday foods, and from Open Food Facts for online searches and barcode scans."}},
+        {"@type":"Question","name":"Do I need an Apple Watch?","acceptedAnswer":{"@type":"Answer","text":"No. Everything works on iPhone alone. The Watch app adds wrist workout logging and a watch face complication."}},
+        {"@type":"Question","name":"How do I cancel my subscription?","acceptedAnswer":{"@type":"Answer","text":"Open Deficit Lab Premium in Settings and tap Manage subscription, or go to iPhone Settings, your Apple ID name, then Subscriptions."}},
+        {"@type":"Question","name":"Does my data leave my device?","acceptedAnswer":{"@type":"Answer","text":"Your meals, workouts, and weigh-ins stay on your device. Food searches and barcodes go to Open Food Facts, purchases are verified via RevenueCat, anonymous technical crash reports (Sentry) can be disabled anytime in Settings, and usage statistics (PostHog) are off by default."}}
+      ]
+    }
+  ]
+}
+</script>
 <style>
-  :root{--bg:#0c1311;--bg-2:#111a17;--card:#141e1b;--ink:#eef5f1;--ink-2:#b3c2bb;--muted:#8a9a93;--line:#22312c;--accent:#3ee69a;--on-accent:#062117;--mint:#a9f1d1;--round:"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-  @media (prefers-color-scheme:light){:root{--bg:#f4f7f4;--bg-2:#e9f0eb;--card:#ffffff;--ink:#15251f;--ink-2:#4a5b54;--muted:#6c7c75;--line:#dde6e0;--accent:#08764e;--on-accent:#ffffff}}
+  :root{
+    color-scheme: light dark;
+    --bg:#f4f7f4; --bg-2:#e9f0eb; --card:#ffffff; --ink:#15251f; --ink-2:#4a5b54; --muted:#6c7c75;
+    --line:#dde6e0; --accent:#08764e; --on-accent:#ffffff; --mint:#a9f1d1; --deep-1:#0b4a35; --deep-2:#052219;
+    --shadow:0 28px 60px -30px rgba(5,34,25,.45);
+    --round:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    --p-bg:#f4f7f4; --p-card:#ffffff; --p-ink:#15251f; --p-ink-2:#4a5b54; --p-line:#dde6e0; --p-btn:#08764e; --p-on-btn:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0c1311; --bg-2:#111a17; --card:#141e1b; --ink:#eef5f1; --ink-2:#b3c2bb; --muted:#8a9a93;
+           --line:#22302b; --accent:#a9f1d1; --on-accent:#052219;
+           --shadow:0 28px 60px -30px rgba(0,0,0,.85);
+           --p-bg:#0c1311; --p-card:#151f1c; --p-ink:#eef5f1; --p-ink-2:#b3c2bb; --p-line:#24332d; --p-btn:#a9f1d1; --p-on-btn:#052219; }
+  }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  .wrap{max-width:68rem;margin:0 auto;padding:0 1.4rem}
-  nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(16px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;gap:1.2rem;height:3.8rem}
-  .brand{display:flex;align-items:center;gap:.65rem;font:800 1.05rem/1 var(--round);text-decoration:none;margin-right:auto}
-  .brand img{border-radius:8px}
-  .links{display:flex;align-items:center;gap:1rem;font-size:.9rem;color:var(--ink-2)}
-  .links a{text-decoration:none}
-  .links a:hover{color:var(--ink)}
-  .langs{font-size:.82rem;opacity:.85}
-  .btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:700;border-radius:999px;padding:.85rem 1.5rem;font-size:.98rem;transition:transform .15s ease}
-  .btn:hover{transform:translateY(-1px)}
-  .btn.small{padding:.52rem 1.05rem;font-size:.88rem}
-  header.hero{padding:5rem 0 4rem;text-align:center}
-  .eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem}
-  h1{font:800 clamp(2.2rem,5vw,3.6rem)/1.06 var(--round);margin:0 auto 1.2rem;max-width:18ch;letter-spacing:-.02em}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:var(--accent)}
+  .wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
   .hl{color:var(--accent)}
-  .lead{font-size:1.12rem;color:var(--ink-2);max-width:38rem;margin:0 auto 2rem}
-  .meta{margin-top:1.1rem;font-size:.88rem;color:var(--muted)}
-  section{padding:4.2rem 0}
-  section.tint{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .head{max-width:42rem;margin-bottom:2.2rem}
-  .head h2{font:800 clamp(1.6rem,3.2vw,2.2rem)/1.15 var(--round);margin:0 0 .6rem}
-  .head p{margin:0;color:var(--ink-2)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem}
-  .feat{background:var(--card);border:1px solid var(--line);border-radius:1.3rem;padding:1.4rem}
-  .feat h3{font:750 1.05rem/1.25 var(--round);margin:0 0 .45rem}
-  .feat p{margin:0;color:var(--ink-2);font-size:.95rem}
-  .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.1rem;max-width:54rem}
-  .plan{background:var(--card);border:1px solid var(--line);border-radius:1.5rem;padding:1.7rem}
-  .plan.plus{border-color:var(--accent);box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 35%,transparent)}
-  .plan h3{margin:0 0 .35rem;font:800 1.2rem/1.2 var(--round)}
-  .price{font:800 1.15rem/1.2 var(--round);color:var(--accent);margin-bottom:1rem}
-  .also{font-size:.9rem;color:var(--muted);margin:0 0 .6rem}
-  .plan ul{margin:0;padding-left:1.15rem;display:grid;gap:.45rem;color:var(--ink-2);font-size:.95rem}
-  .note{margin-top:1.2rem;font-size:.88rem;color:var(--muted);max-width:50rem}
-  footer{padding:2.5rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
-  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
-  @media (max-width:740px){.links a:not(.langs a){display:none}}
 
-  .langs{display:inline-flex;align-items:center;gap:.2rem;background:var(--bg-2);border:1px solid var(--line);border-radius:999px;padding:.2rem .3rem;font-size:.78rem;font-weight:700}
-  .langs a{padding:.22rem .46rem;border-radius:999px;text-decoration:none;color:var(--ink-2)}
+  nav{position:sticky;top:0;z-index:20;backdrop-filter:saturate(1.6) blur(18px);-webkit-backdrop-filter:saturate(1.6) blur(18px);
+    background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+  nav .wrap{display:flex;align-items:center;gap:1.5rem;height:3.75rem}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.1rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+  .brand img{width:32px;height:32px;border-radius:8px}
+  nav .links{display:flex;gap:1.4rem;margin-left:auto}
+  nav .links a{color:var(--ink-2);text-decoration:none;font-size:.94rem;font-weight:550}
+  nav .links a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--accent);color:var(--on-accent);text-decoration:none;
+    font-weight:700;border-radius:999px;padding:.85rem 1.55rem;font-size:1rem;
+    box-shadow:0 14px 30px -16px color-mix(in srgb,var(--accent) 80%,transparent);transition:transform .2s ease, box-shadow .2s ease}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 20px 36px -16px color-mix(in srgb,var(--accent) 90%,transparent)}
+  .btn svg{width:1.15em;height:1.15em;fill:currentColor}
+  .btn.small{padding:.5rem 1.05rem;font-size:.9rem;box-shadow:none}
+
+  .hero{position:relative;padding:4.5rem 0 5rem}
+  .hero::before{content:"";position:absolute;inset:-12rem -20% auto;height:44rem;z-index:-1;
+    background:radial-gradient(42rem 26rem at 78% 30%,color-mix(in srgb,var(--mint) 38%,transparent),transparent 70%),
+               radial-gradient(34rem 22rem at 10% 10%,color-mix(in srgb,var(--accent) 14%,transparent),transparent 70%)}
+  @media (prefers-color-scheme: dark){
+    .hero::before{background:radial-gradient(42rem 26rem at 78% 30%,rgba(11,74,53,.75),transparent 70%),
+               radial-gradient(34rem 22rem at 10% 10%,rgba(169,241,209,.08),transparent 70%)}
+  }
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+  .eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem}
+  h1{font-size:clamp(2.4rem,5.6vw,4.1rem);line-height:1.03;letter-spacing:-.04em;margin:0 0 1.25rem;font-weight:850}
+  h1 .eq{display:block;white-space:nowrap}
+  .lead{font-size:1.2rem;color:var(--ink-2);max-width:31rem;margin:0 0 2rem}
+  .meta{margin-top:1rem;color:var(--muted);font-size:.9rem}
+
+  .stage{position:relative;justify-self:center;width:min(58%,18.5rem);aspect-ratio:1206/2622;container-type:inline-size}
+  .phone{position:absolute;inset:0;border-radius:13cqw;overflow:hidden;background:var(--p-bg);color:var(--p-ink);
+    box-shadow:0 0 0 2.6cqw #0b0f0e,0 0 0 3cqw #39413e,var(--shadow)}
+  .island{position:absolute;top:3.1cqw;left:50%;transform:translateX(-50%);width:31%;height:8.5cqw;background:#000;border-radius:999px;z-index:3}
+  @media (prefers-color-scheme: dark){ .island{box-shadow:0 0 0 1.5px rgba(255,255,255,.16)} }
+  .app{position:absolute;inset:0;padding:17cqw 4.6cqw 0;display:flex;flex-direction:column;gap:3cqw;font-size:4cqw}
+  .app .sb{position:absolute;top:5.2cqw;left:11cqw;font:650 4.3cqw/1 -apple-system,sans-serif}
+  .app h4{margin:0;font-size:8.2cqw;letter-spacing:-.03em;font-weight:800;line-height:1.1}
+  .day{display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:4.2cqw}
+  .day i{width:10cqw;height:10cqw;border-radius:50%;background:var(--p-card);display:grid;place-items:center;font-style:normal;
+    color:var(--p-ink-2);box-shadow:0 0 0 1px var(--p-line);font-size:5cqw}
+  .day i:last-child{opacity:.4}
+  .kcal{border-radius:6cqw;padding:5cqw 4.6cqw;color:#eef5f1;
+    background:radial-gradient(120% 90% at 100% 0%,#2a6350,transparent 60%),linear-gradient(160deg,#0b4a35,#052219)}
+  .kcal .top{display:flex;align-items:center;gap:4cqw}
+  .ring{position:relative;flex:0 0 22cqw;height:22cqw}
+  .ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+  .ring circle{fill:none;stroke-width:9;stroke-linecap:round}
+  .ring .trk{stroke:rgba(255,255,255,.14)}
+  .ring .val{stroke:#a9f1d1;stroke-dasharray:263.9;stroke-dashoffset:263.9;transition:stroke-dashoffset .9s cubic-bezier(.2,.7,.2,1)}
+  .ring b{position:absolute;inset:0;display:grid;place-items:center;font:750 4.6cqw/1 var(--round);font-variant-numeric:tabular-nums}
+  .eaten{font:800 9cqw/1 var(--round);font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
+  .eaten small{display:block;margin-top:1.4cqw;font:500 4cqw/1.15 -apple-system,sans-serif;color:rgba(238,245,241,.7);letter-spacing:0}
+  .left{margin-top:1.8cqw;font-size:3.8cqw;color:rgba(238,245,241,.82)}
+  .macros{display:grid;grid-template-columns:repeat(3,1fr);gap:3cqw;margin-top:5cqw;text-align:center}
+  .macros b{display:block;font:750 4.8cqw/1.1 var(--round);font-variant-numeric:tabular-nums}
+  .macros small{display:block;font-size:3.4cqw;color:rgba(238,245,241,.7)}
+  .macros u{display:block;height:1cqw;border-radius:99px;background:rgba(255,255,255,.14);margin-top:1.8cqw;overflow:hidden;text-decoration:none}
+  .macros u s{display:block;height:100%;width:0;border-radius:99px;transition:width .9s cubic-bezier(.2,.7,.2,1)}
+  .add{border-radius:4.6cqw;background:var(--p-btn);color:var(--p-on-btn);font-weight:700;text-align:center;padding:3.6cqw;font-size:4.4cqw}
+  .meals{display:grid;gap:2.2cqw}
+  .meal{display:flex;justify-content:space-between;align-items:center;background:var(--p-card);border-radius:4cqw;padding:3.4cqw 4cqw;
+    box-shadow:0 0 0 1px var(--p-line);font-weight:650;font-size:3.9cqw;transition:opacity .5s ease, transform .5s ease, box-shadow .5s ease}
+  .meal span{font-weight:500;color:var(--p-ink-2);font-variant-numeric:tabular-nums}
+  .meal.off{opacity:.36}
+  .meal.now{transform:scale(1.025);box-shadow:0 0 0 1.5px var(--p-btn)}
+  .tabs{position:absolute;left:5cqw;right:5cqw;bottom:4.5cqw;height:16cqw;border-radius:99px;display:flex;align-items:center;justify-content:space-around;
+    background:color-mix(in srgb,var(--p-card) 86%,transparent);box-shadow:0 0 0 1px var(--p-line),0 6cqw 10cqw -6cqw rgba(0,0,0,.25);font-size:2.7cqw;font-weight:600}
+  .tabs span{display:grid;justify-items:center;gap:1cqw;padding:1.6cqw 3.4cqw;border-radius:99px}
+  .tabs svg{width:5.6cqw;height:5.6cqw;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .tabs .on{color:var(--p-btn);background:color-mix(in srgb,var(--p-ink) 9%,transparent)}
+  .float{position:absolute;border-radius:6cqw;color:#eef5f1;box-shadow:var(--shadow);animation:bob 7s ease-in-out infinite;
+    background:linear-gradient(160deg,#0b4a35,#052219);padding:4cqw;display:flex;flex-direction:column;justify-content:flex-end}
+  .w1{width:42cqw;height:42cqw;left:-38cqw;top:11%;border:1px solid rgba(255,255,255,.08)}
+  .w2{width:44cqw;right:-38cqw;bottom:19%;animation-delay:-3.5s;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+  .float em{font-style:normal;font-size:3.2cqw;font-weight:700;letter-spacing:.04em;text-transform:uppercase;opacity:.75;margin-bottom:auto}
+  .w2 em{margin-bottom:2cqw;color:var(--accent);opacity:1}
+  .float b{font:800 9cqw/1 var(--round);color:#a9f1d1;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .w2 b{font:800 5.6cqw/1.15 -apple-system,sans-serif;color:var(--ink)}
+  .float small{font-size:3.4cqw;opacity:.85;margin-top:1cqw}
+  @keyframes bob{50%{transform:translateY(-10px)}}
+
+  section{padding:4.5rem 0}
+  .head{max-width:38rem;margin:0 0 2.5rem}
+  h2{font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.035em;line-height:1.1;margin:0 0 .8rem;font-weight:820}
+  .head p,.sub{color:var(--ink-2);font-size:1.08rem;margin:0}
+  .tint{background:var(--bg-2)}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  .feat{background:var(--card);border:1px solid var(--line);border-radius:1.4rem;padding:1.5rem;transition:transform .25s ease, box-shadow .25s ease}
+  .feat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .feat .ic{width:2.75rem;height:2.75rem;border-radius:.85rem;display:grid;place-items:center;margin-bottom:1rem;
+    background:color-mix(in srgb,var(--accent) 13%,transparent)}
+  .feat .ic svg{width:1.4rem;height:1.4rem;stroke:var(--accent);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .feat h3{font-size:1.08rem;margin:0 0 .35rem;letter-spacing:-.01em}
+  .feat p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+  .equation{display:grid;gap:.7rem;margin-top:1.8rem;max-width:27rem}
+  .term{display:grid;grid-template-columns:7.2rem 1fr;gap:1rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:1.2rem;padding:1rem 1.2rem}
+  .term b{font:800 1.9rem/1 var(--round);font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
+  .term span{display:block;font-weight:700}
+  .term p{margin:.15rem 0 0;color:var(--ink-2);font-size:.92rem}
+  .term.result{border:0;color:#eef5f1;background:linear-gradient(160deg,var(--deep-1),var(--deep-2));box-shadow:var(--shadow)}
+  .term.result b{color:#a9f1d1}
+  .term.result p{color:rgba(238,245,241,.78)}
+  .op{font:800 1.4rem/1 var(--round);color:var(--muted);padding-left:1.3rem}
+
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+  .duo.flip .shots{order:2}
+  .shots{display:flex;gap:1.7rem;justify-content:center;align-items:flex-end;padding:1.6rem .8rem .6rem}
+  .device{position:relative;width:44%;aspect-ratio:1206/2622;container-type:inline-size}
+  .device picture{display:block;height:100%}
+  .device img{width:100%;height:100%;object-fit:cover;border-radius:13cqw;background:#000;
+    box-shadow:0 0 0 2.6cqw #0b0f0e,0 0 0 3cqw #39413e,var(--shadow)}
+  .device::after{content:"";position:absolute;top:3.1cqw;left:50%;transform:translateX(-50%);width:31%;height:8.5cqw;background:#000;border-radius:999px}
+  @media (prefers-color-scheme: dark){ .device::after{box-shadow:0 0 0 1.5px rgba(255,255,255,.16)} }
+  .shots .device:last-child:not(:first-child){transform:translateY(-1.6rem)}
+  .shots.solo .device{width:min(62%,16.5rem)}
+  .list{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;gap:.9rem}
+  .list li{display:flex;gap:.8rem;color:var(--ink-2)}
+  .list li::before{content:"";flex:0 0 .55rem;height:.55rem;margin-top:.55rem;border-radius:50%;background:var(--accent)}
+  .list b{color:var(--ink)}
+  .ills{display:flex;gap:.8rem;margin-top:3rem;overflow-x:auto;padding-bottom:.4rem;scrollbar-width:none}
+  .ills::-webkit-scrollbar{display:none}
+  .ills figure{flex:0 0 auto;width:9.5rem;margin:0;background:#fff;border-radius:1.2rem;padding:.6rem .6rem .7rem;border:1px solid var(--line)}
+  .ills img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;filter:hue-rotate(78deg)}
+  .ills figcaption{text-align:center;font-size:.82rem;font-weight:650;color:#15251f;margin-top:.2rem}
+
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:50rem}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:1.5rem;padding:1.7rem}
+  .plan.plus{border:0;color:#eef5f1;background:radial-gradient(120% 90% at 100% 0%,#1d5b47,transparent 60%),linear-gradient(160deg,#0b4a35,#052219);box-shadow:var(--shadow)}
+  .plan h3{margin:0 0 .2rem;font-size:1.25rem}
+  .plan .price{font:800 1.75rem/1.2 var(--round);margin:.2rem 0 1rem}
+  .plan.plus .price{color:#a9f1d1}
+  .plan ul{margin:0;padding:0;list-style:none;display:grid;gap:.55rem;font-size:.96rem}
+  .plan li{display:flex;gap:.55rem}
+  .plan li::before{content:"✓";font-weight:800;color:var(--accent)}
+  .plan.plus li::before{color:#a9f1d1}
+  .plan:not(.plus) li{color:var(--ink-2)}
+  .plan .also{margin:0 0 .7rem;font-size:.9rem;color:rgba(238,245,241,.75)}
+  .note{color:var(--muted);font-size:.9rem;max-width:50rem;margin:1.2rem 0 0}
+
+  .faq{max-width:46rem}
+  details{background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:1rem 1.2rem;margin-bottom:.6rem}
+  summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--accent);font-weight:800;font-size:1.2rem;line-height:1.2}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--ink-2);margin:.7rem 0 0;font-size:.97rem}
+
+  .closing{text-align:center;padding:5rem 0}
+  .closing img{width:84px;height:84px;border-radius:20px;margin:0 auto 1.4rem;box-shadow:var(--shadow)}
+  .closing p{color:var(--ink-2);max-width:30rem;margin:0 auto 1.8rem;font-size:1.08rem}
+  .help{background:var(--card);border:1px solid var(--line);border-radius:1.4rem;padding:1.5rem;max-width:46rem;color:var(--ink-2)}
+  .help p{margin:0 0 .5rem}.help p:last-child{margin:0}
+  footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.88rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center}
+  footer a{color:var(--muted)}
+  footer .sp{flex:1}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:900px){
+    .hero{padding:2.5rem 0 3.5rem}
+    .hero .wrap,.duo{grid-template-columns:1fr;gap:2.5rem}
+    .duo.flip .shots{order:0}
+    .stage{width:min(54%,15rem);margin-top:.5rem}
+    .grid{grid-template-columns:1fr 1fr}
+    nav .links{display:none}
+    nav .btn{margin-left:auto}
+    section{padding:3.2rem 0}
+    .equation{max-width:none}
+  }
+  @media (max-width:560px){
+    .grid,.plans{grid-template-columns:1fr}
+    h1 .eq{white-space:normal}
+    .shots{gap:1.2rem;padding-inline:.4rem}
+    .device{width:46%}
+    .term{grid-template-columns:6.2rem 1fr}
+    .term b{font-size:1.6rem}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .float{animation:none}
+    .reveal{opacity:1;transform:none;transition:none}
+    .feat,.btn,.meal,.ring .val,.macros u s{transition:none}
+  }
+
+  .langs{display:inline-flex;align-items:center;gap:.25rem;background:var(--bg-2);border:1px solid var(--line);border-radius:999px;padding:.2rem .35rem;font-size:.78rem;font-weight:700}
+  .langs a{padding:.22rem .48rem;border-radius:999px;text-decoration:none;color:var(--ink-2)}
   .langs a:hover{background:var(--card);color:var(--ink)}
   .langs a.cur{background:var(--accent);color:var(--on-accent)}
-  .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem;margin-top:1.3rem}
-  .trust span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .78rem;font-size:.82rem;font-weight:600;color:var(--ink-2)}
-  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(13.5rem,1fr));gap:1.1rem;margin-top:2.8rem}
-  .shot{background:var(--card);border:1px solid var(--line);border-radius:1.4rem;padding:.75rem;text-align:center}
-  .shot img{width:100%;height:auto;border-radius:1rem;display:block;box-shadow:0 12px 30px rgba(0,0,0,.35)}
-  .shot figcaption{margin-top:.7rem;font-size:.86rem;font-weight:600;color:var(--ink-2)}
+  .trust{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.25rem}
+  .trust span{display:inline-flex;align-items:center;gap:.35rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .75rem;font-size:.82rem;font-weight:600;color:var(--ink-2)}
+  @media (max-width:740px){.langs{margin-left:auto}}
 
   /* langs-responsive-fix */
   @media (max-width:900px){nav .wrap{gap:.6rem} nav .langs{margin-left:auto} nav .btn{margin-left:0}}
@@ -85,12 +293,16 @@
 </style>
 </head>
 <body>
+
 <nav>
   <div class="wrap">
     <a class="brand" href="#top"><img src="../assets/icon.png" alt="" width="32" height="32">Nutri-Fit</a>
     <div class="links">
-      <a href="#features">Funzioni</a>
+      <a href="#balance">Bilancio</a>
+      <a href="#workouts">Allenamenti</a>
+      <a href="#nutrition">Nutrizione</a>
       <a href="#premium">Premium</a>
+      <a href="#faq">FAQ</a>
     </div>
     <span class="langs" aria-label="Languages"><a href="../" lang="fr">FR</a><a href="../en/" lang="en">EN</a><a href="../es/" lang="es">ES</a><a href="../de/" lang="de">DE</a><a href="../it/" lang="it" class="cur" aria-current="page">IT</a><a href="../pt/" lang="pt">PT</a></span>
     <a class="btn small" href="https://apps.apple.com/app/id6804208154">Scarica</a>
@@ -99,67 +311,385 @@
 
 <header class="hero" id="top">
   <div class="wrap">
-    <span class="eyebrow">Scheda palestra & Contacalorie per iPhone</span>
-    <h1>Assunte − bruciate <span class="eq">= <span class="hl">bilancio.</span></span></h1>
-    <p class="lead">Perdi grasso o metti massa senza andare a tentoni: Nutri-Fit unisce allenamenti, calorie e la data stimata del tuo peso obiettivo su iPhone e Apple Watch.</p>
-    <a class="btn" href="https://apps.apple.com/app/id6804208154">Scarica su App&nbsp;Store</a>
-    <p class="meta">Gratis · 7 giorni gratis (annuale) o Accesso a vita · iPhone &amp; Apple&nbsp;Watch · iOS&nbsp;17+</p>
-    <div class="trust"><span>✓ 1 app invece di 2</span><span>✓ Senza account né pub</span><span>✓ Dati 100 % locali</span><span>✓ 7 giorni gratis o A vita</span></div>
-    <div class="gallery" aria-label="Dentro l’app">
-      <figure class="shot" style="margin:0"><img src="../assets/bilan-sombre.jpg" alt="Bilancio e deficit live" loading="lazy"><figcaption>Bilancio e deficit live</figcaption></figure>
-      <figure class="shot" style="margin:0"><img src="../assets/seance-sombre.jpg" alt="Allenamento guidato" loading="lazy"><figcaption>Allenamento guidato</figcaption></figure>
-      <figure class="shot" style="margin:0"><img src="../assets/nutrition-sombre.jpg" alt="Diario pasti e macro" loading="lazy"><figcaption>Diario pasti e macro</figcaption></figure>
-      <figure class="shot" style="margin:0"><img src="../assets/serie-sombre.jpg" alt="Registro rapido serie" loading="lazy"><figcaption>Registro rapido serie</figcaption></figure>
+    <div>
+      <span class="eyebrow">Scheda palestra &amp; Contacalorie per iPhone</span>
+      <h1>Assunte − bruciate <span class="eq">= <span class="hl">bilancio.</span></span></h1>
+      <p class="lead">Nutri-Fit collega i tuoi allenamenti e il diario alimentare in un solo numero, leggibile al volo su iPhone e Apple&nbsp;Watch.</p>
+      <a class="btn" href="https://apps.apple.com/app/id6804208154">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.21 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.7.71 2.87.69 1.19-.02 1.94-1.08 2.66-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.34-3.54ZM14.2 6.1c.61-.74 1.02-1.77.91-2.8-.88.04-1.94.59-2.57 1.33-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.23Z"/></svg>
+        Scarica su App&nbsp;Store
+      </a>
+      <p class="meta">Gratis · 7 giorni gratis (annuale) o Accesso a vita · iPhone e Apple&nbsp;Watch · iOS&nbsp;17+</p>
+      <div class="trust"><span>✓ 1 app invece di 2</span><span>✓ Senza account né pub</span><span>✓ Dati 100 % locali</span><span>✓ 7 giorni gratis o A vita</span></div>
+    </div>
+
+    <div class="stage" role="img" aria-label="Animated preview: the Nutrition tab fills up meal by meal while your daily energy balance updates.">
+      <div class="phone" aria-hidden="true">
+        <div class="island"></div>
+        <div class="app">
+          <span class="sb">9:41</span>
+          <h4>Nutrizione</h4>
+          <div class="day"><i>‹</i>Oggi<i>›</i></div>
+          <div class="kcal">
+            <div class="top">
+              <div class="ring">
+                <svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="42"/><circle class="val" id="ring" cx="50" cy="50" r="42"/></svg>
+                <b id="pct">0%</b>
+              </div>
+              <div>
+                <div class="eaten"><span id="eaten">0</span> <small>/ 2420 a 2910 kcal</small></div>
+                <div class="left" id="left">Mancano 2420 a 2910 kcal per la tua zona.</div>
+              </div>
+            </div>
+            <div class="macros">
+              <div><b id="p">0 g</b><small>Proteine</small><u><s id="pb" style="background:#a9f1d1"></s></u></div>
+              <div><b id="g">0 g</b><small>Carbo</small><u><s id="gb" style="background:#8fc7ee"></s></u></div>
+              <div><b id="l">0 g</b><small>Grassi</small><u><s id="lb" style="background:#ffb39b"></s></u></div>
+            </div>
+          </div>
+          <div class="add">+ Aggiungi alimento</div>
+          <div class="meals" id="meals">
+            <div class="meal off">Colazione <span>334 kcal</span></div>
+            <div class="meal off">Pranzo <span>482 kcal</span></div>
+            <div class="meal off">Spuntini <span>356 kcal</span></div>
+            <div class="meal off">Cena <span>1167 kcal</span></div>
+          </div>
+          <div class="tabs">
+            <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 6"/></svg>Bilancio</span>
+            <span><svg viewBox="0 0 24 24"><path d="M3 12h18M6.5 7.5v9M17.5 7.5v9M3.5 9.5v5M20.5 9.5v5"/></svg>Scheda</span>
+            <span class="on"><svg viewBox="0 0 24 24"><path d="M7 3v8M4.5 3v4.5a2.5 2.5 0 0 0 5 0V3M7 11v10M16.5 3c-1.8 1.6-2.5 4-2.5 7h2.5V3Zm0 7v11"/></svg>Diario</span>
+            <span><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 12h3M11 12h9M4 17h8M16 17h4"/><circle cx="16" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="14" cy="17" r="2"/></svg>Impost.</span>
+          </div>
+        </div>
+      </div>
+      <div class="float w1" aria-hidden="true"><em>Bilancio di oggi</em><b id="bal">−2668</b><small>kcal · assunte − bruciate</small></div>
+      <div class="float w2" aria-hidden="true"><em>Scheda di oggi</em><b>Full body</b><small>0 / 15 serie</small></div>
     </div>
   </div>
 </header>
 
-<section id="features">
+<main>
+
+<section id="balance">
+  <div class="wrap duo">
+    <div class="reveal">
+      <h2>Un solo numero per sapere dove sei.</h2>
+      <p class="sub">Most apps track lifting in one place and calories in another. Deficit Lab combines both for you—by day, week, or month.</p>
+      <div class="equation">
+        <div class="term"><b>2,020</b><div><span>Eaten</span><p>Logged in your food diary.</p></div></div>
+        <div class="op" aria-hidden="true">−</div>
+        <div class="term"><b>2,668</b><div><span>Burned</span><p>Your estimated expenditure, including Apple&nbsp;Health active calories if allowed.</p></div></div>
+        <div class="op" aria-hidden="true">=</div>
+        <div class="term result"><b>−648</b><div><span>Balance</span><p>Estimated deficit or surplus, in kilocalories.</p></div></div>
+      </div>
+    </div>
+    <div class="shots solo reveal">
+      <div class="device"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="../assets/bilan-sombre.jpg">
+        <img src="../assets/bilan-clair.jpg" alt="Deficit Lab overview showing daily energy balance, target calorie zone, and weekly consistency" loading="lazy" width="720" height="1565">
+      </picture></div>
+    </div>
+  </div>
+</section>
+
+<section id="workouts" class="tint">
+  <div class="wrap duo">
+    <div class="shots reveal">
+      <div class="device"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="../assets/seance-sombre.jpg">
+        <img src="../assets/seance-clair.jpg" alt="Deficit Lab workout tab showing Full body routine with 6 exercises and 15 sets" loading="lazy" width="720" height="1565">
+      </picture></div>
+      <div class="device"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="../assets/serie-sombre.jpg">
+        <img src="../assets/serie-clair.jpg" alt="Active workout set player showing barbell squat, previous performance, and load adjustment" loading="lazy" width="720" height="1565">
+      </picture></div>
+    </div>
+    <div class="reveal">
+      <h2>Allenamenti guidati, serie dopo serie.</h2>
+      <p class="sub">Start with a proven split or build your own, then focus on lifting.</p>
+      <ul class="list">
+        <li><span><b>Ready-to-use templates.</b> Beginner Full Body, Push · Pull · Legs, Upper · Lower, 3-day split for lean bulk or cutting, Strength 5×5, and Home no-equipment.</span></li>
+        <li><span><b>Last session right in front of you.</b> Previous weights and reps appear automatically and adjust in one tap.</span></li>
+        <li><span><b>Rest timer everywhere.</b> Live Activity keeps your timer and next set on your Lock Screen, Dynamic Island, and Apple&nbsp;Watch.</span></li>
+        <li><span><b>Illustrated exercises.</b> Always see the movement before your set.</span></li>
+        <li><span><b>Personal records included free.</b> Track estimated strength, reps, and timed holds without a paywall.</span></li>
+        <li><span><b>Clear post-workout summary.</b> Compare volume and sets directly against your previous session.</span></li>
+      </ul>
+    </div>
+  </div>
   <div class="wrap">
-    <div class="head">
-      <h2>Tutto ciò che serve, senza attrito.</h2>
-      <p>Progettata per registrare serie e pasti in pochi secondi, in palestra o a casa.</p>
+    <div class="ills reveal" aria-label="Sample exercise illustrations">
+      <figure><img src="../assets/ex-squat.jpg" alt="Barbell squat illustration" loading="lazy" width="360" height="360"><figcaption>Barbell squat</figcaption></figure>
+      <figure><img src="../assets/ex-bench.jpg" alt="Bench press illustration" loading="lazy" width="360" height="360"><figcaption>Bench press</figcaption></figure>
+      <figure><img src="../assets/ex-deadlift.jpg" alt="Deadlift illustration" loading="lazy" width="360" height="360"><figcaption>Deadlift</figcaption></figure>
+      <figure><img src="../assets/ex-pullups.jpg" alt="Pull-ups illustration" loading="lazy" width="360" height="360"><figcaption>Pull-ups</figcaption></figure>
+      <figure><img src="../assets/ex-ohp.jpg" alt="Overhead press illustration" loading="lazy" width="360" height="360"><figcaption>Overhead press</figcaption></figure>
+      <figure><img src="../assets/ex-row.jpg" alt="Barbell row illustration" loading="lazy" width="360" height="360"><figcaption>Barbell row</figcaption></figure>
+      <figure><img src="../assets/ex-curl.jpg" alt="Barbell curl illustration" loading="lazy" width="360" height="360"><figcaption>Barbell curl</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="nutrition">
+  <div class="wrap duo">
+    <div class="reveal">
+      <h2>Un diario alimentare costruito per la velocità.</h2>
+      <p class="sub">Logging meals should take seconds, not longer than eating them.</p>
+      <ul class="list">
+        <li><span><b>Fast barcode scanner.</b> Product photos, Nutri-Score, serving sizes, and offline memory powered by Open&nbsp;Food&nbsp;Facts.</span></li>
+        <li><span><b>Built-in offline food catalog.</b> Common whole foods are illustrated and ready without a connection, plus custom food creation.</span></li>
+        <li><span><b>Recent foods in one tap.</b> Re-log your everyday staples instantly.</span></li>
+        <li><span><b>A calorie zone instead of a rigid number.</b> See what is left to finish in your target range alongside protein, carbs, fat, water, and weight.</span></li>
+        <li><span><b>Apple Health, on your terms.</b> Optionally sync workouts, meals, water, and weigh-ins.</span></li>
+      </ul>
+    </div>
+    <div class="shots reveal">
+      <div class="device"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="../assets/nutrition-sombre.jpg">
+        <img src="../assets/nutrition-clair.jpg" alt="Nutrition tab showing daily calorie ring, macros, and meal log" loading="lazy" width="720" height="1565">
+      </picture></div>
+      <div class="device"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="../assets/ajout-sombre.jpg">
+        <img src="../assets/ajout-clair.jpg" alt="Add food screen with search, barcode scanner, and illustrated food catalog" loading="lazy" width="720" height="1565">
+      </picture></div>
+    </div>
+  </div>
+</section>
+
+<section id="everywhere" class="tint">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Proprio dove guardi.</h2>
+      <p>Your calorie balance and today's workout live on your Lock Screen, Home Screen, and wrist.</p>
     </div>
     <div class="grid">
-      <div class="feat"><h3>Equazione energetica live</h3><p>Controlla calorie assunte, bruciate e il budget deficit su 7 giorni a colpo d’occhio.</p></div>
-      <div class="feat"><h3>Scheda palestra veloce</h3><p>Modelli pronti (Full body, PPL, Upper-Lower, 5×5), calcolatore visivo dischi e timer recupero fluttuante.</p></div>
-      <div class="feat"><h3>Mappa muscolare anatomica</h3><p>Visualizza i gruppi muscolari allenati negli ultimi 7 giorni e condividi la card 9:16.</p></div>
-      <div class="feat"><h3>Scanner codici a barre</h3><p>Scansiona prodotti (Open Food Facts), cerca tra 100 alimenti illustrati o copia i pasti di ieri in 1 tap.</p></div>
-      <div class="feat"><h3>Widget e Apple Watch</h3><p>Segna serie, recuperi e acqua dalla schermata Home, Live Activity, Dynamic Island o dal polso.</p></div>
-      <div class="feat"><h3>Privacy reale</h3><p>Senza account né pubblicità. Dati salvati sul tuo iPhone con export JSON/CSV. Sentry disattivabile; PostHog disattivo di default.</p></div>
+      <div class="feat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="6.5" y="6" width="11" height="12" rx="3"/><path d="M9 6 9.6 2.5h4.8L15 6M9 18l.6 3.5h4.8L15 18M12 10v2.4l1.6 1"/></svg></div>
+        <h3>Apple Watch</h3>
+        <p>Log sets and rest timers on your wrist with a dedicated watch face complication.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2.2"/><rect x="13" y="3" width="8" height="8" rx="2.2"/><rect x="3" y="13" width="18" height="8" rx="2.2"/></svg></div>
+        <h3>Widgets &amp; Control Center</h3>
+        <p>Today's balance, Today's workout, and one-tap water logging on Home Screen, Lock Screen, and Control Center.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <h3>Live Activity</h3>
+        <p>Adjust weight and reps, log sets, and track rest directly on your Lock Screen and Dynamic Island.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"/></svg></div>
+        <h3>Optional reminders</h3>
+        <p>Workout, weekly weigh-in, and evening check-in reminders—all off by default until you want them.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></div>
+        <h3>Private Lock Screen option</h3>
+        <p>Hide calorie numbers from your Lock Screen widgets with a single toggle.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z"/></svg></div>
+        <h3>Six languages</h3>
+        <p>English, French, Spanish, Italian, German, and Portuguese.</p>
+      </div>
     </div>
+  </div>
+</section>
+
+<section id="privacy">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>I tuoi dati restano tuoi.</h2>
+      <p>No account required, no ads, and no ad tracking.</p>
+    </div>
+    <div class="grid">
+      <div class="feat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg></div>
+        <h3>Stored on your device</h3>
+        <p>Meals, workouts, plans, and weigh-ins are saved on your iPhone—never on a Deficit Lab server.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 15V3M8 7l4-4 4 4"/></svg></div>
+        <h3>Free backups &amp; CSV export</h3>
+        <p>Export your full diary as JSON or CSV for spreadsheets and restore anytime—completely free.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.1 7.5 9.5 4.4-1.4 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg></div>
+        <h3>Privacy you control</h3>
+        <p>Usage analytics (PostHog) are off by default. Anonymous technical crash reports (Sentry) can be disabled anytime in Settings — never meals, workouts, or body metrics.</p>
+      </div>
+    </div>
+    <p class="note reveal">Full details, including third-party services, are in our <a href="../privacy/#en">privacy policy</a>.</p>
   </div>
 </section>
 
 <section id="premium" class="tint">
   <div class="wrap">
-    <div class="head">
+    <div class="head reveal">
       <h2>L’essenziale è gratis. Premium accelera i risultati.</h2>
-      <p>Il diario base e l’esportazione restano sempre gratuiti. Premium sblocca proiezioni e analisi avanzate.</p>
+      <p>Your training log and food diary never expire behind a paywall. Premium is built for lifters who want weekly insights and plateau detection.</p>
     </div>
-    <div class="plans">
+    <div class="compare-banner reveal" style="background:var(--card);border:1px solid var(--line);border-radius:1.25rem;padding:1.1rem 1.35rem;margin-bottom:1.4rem;max-width:50rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem">
+      <div style="font-size:.95rem;color:var(--ink-2)"><strong style="color:var(--ink)">1 app invece di 2 abbonamenti:</strong> sostituisce sia la scheda palestra che il contacalorie a una frazione del prezzo.</div>
+      <a class="btn small" href="https://apps.apple.com/app/id6804208154">Prova 7 giorni gratis</a>
+    </div>
+    <div class="plans reveal">
       <div class="plan">
         <h3>Nutri-Fit</h3>
         <div class="price">Gratis</div>
-        <ul><li>Schede guidate e registro serie</li><li>Diario alimentare e scanner</li><li>Bilancio energetico giornaliero</li><li>Apple Watch e Widget interattivi</li><li>Esportazione JSON e CSV</li></ul>
+        <ul>
+          <li>Guided workout plans &amp; player</li>
+          <li>Food diary &amp; barcode scanner</li>
+          <li>Daily energy balance</li>
+          <li>Apple Watch companion app</li>
+          <li>Personal records</li>
+          <li>JSON &amp; CSV data export</li>
+        </ul>
       </div>
       <div class="plan plus">
         <h3>Nutri-Fit Premium</h3>
         <div class="price">7 giorni gratis (annuale) · o A vita</div>
         <p class="also">Tutto il piano Gratis, in più:</p>
-        <ul><li>Proiezione datata interattiva verso il peso obiettivo</li><li>Riepilogo settimanale, curve di forza e rilevamento stalli</li><li>Coach forza 60 giorni ed equilibrio muscolare</li><li>Pasti preferiti e inserimento da foto o testo sul dispositivo</li></ul>
-        <p style="margin-top:1.3rem"><a class="btn small" href="https://apps.apple.com/app/id6804208154">Prova 7 giorni gratis su iPhone</a></p>
+        <ul>
+          <li>Proiezione datata interattiva verso il peso obiettivo</li>
+          <li>Full daily coach guidance</li>
+          <li>Weekly energy &amp; training review</li>
+          <li>Exercise strength curves &amp; plateau spotting</li>
+          <li>Muscle group balance breakdown</li>
+          <li>On-device AI meal entry from photo or text &amp; saved favorites</li>
+        </ul>
+        <p style="margin-top:1.25rem"><a class="btn small" href="https://apps.apple.com/app/id6804208154">Prova 7 giorni gratis su iPhone</a></p>
       </div>
     </div>
-    <p class="note">Piani Annuale (7 giorni gratis), Mensile senza vincoli o Accesso a vita (acquisto unico). Prezzi esatti mostrati nell’app.</p>
+    <p class="note reveal">Yearly (7-day free trial), flexible Monthly, or one-time Lifetime purchase. Exact pricing in your local currency is shown in the app before purchase.</p>
   </div>
 </section>
 
+<section id="faq">
+  <div class="wrap">
+    <div class="head reveal"><h2>Domande frequenti</h2></div>
+    <div class="faq reveal">
+      <details>
+        <summary>Is Deficit Lab free?</summary>
+        <p>Yes. Your workouts, food diary, energy balance, Apple&nbsp;Watch app, personal records, and data export are free with no time limit. Deficit Lab Premium is an optional subscription with a free trial for deeper analytics.</p>
+      </details>
+      <details>
+        <summary>How is the energy balance calculated?</summary>
+        <p>It is the difference between what you ate in your food diary and your estimated daily expenditure, including active calories read from Apple&nbsp;Health if you grant permission. Estimates are tracking aids, not medical measurements.</p>
+      </details>
+      <details>
+        <summary>Where do nutrition facts come from?</summary>
+        <p>From a built-in catalog for everyday foods, and from <a href="https://world.openfoodfacts.org" rel="noopener">Open&nbsp;Food&nbsp;Facts</a> for online searches and barcode scans.</p>
+      </details>
+      <details>
+        <summary>Do I need an Apple Watch?</summary>
+        <p>No. Everything works on iPhone alone. The Watch app adds wrist workout logging and a watch face complication.</p>
+      </details>
+      <details>
+        <summary>How do I cancel my subscription?</summary>
+        <p>Open Deficit Lab Premium in Settings and tap <em>Manage subscription</em>, or go to iPhone Settings → your Apple Account → Subscriptions.</p>
+      </details>
+      <details>
+        <summary>Does my data leave my device?</summary>
+        <p>Your meals, workouts, and weigh-ins stay on your device. Food searches and barcodes go to Open&nbsp;Food&nbsp;Facts, subscriptions are verified via RevenueCat with a random ID, anonymous technical crash reports (Sentry, EU) can be disabled anytime in Settings, and usage statistics (PostHog, EU) are off by default. See the <a href="../privacy/#en">privacy policy</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="support" class="tint">
+  <div class="wrap">
+    <div class="head reveal"><h2>Serve aiuto?</h2></div>
+    <div class="help reveal">
+      <p>Write to <a href="mailto:abdelhafid.younes@gmail.com?subject=Deficit%20Lab%20Support">abdelhafid.younes@gmail.com</a>.</p>
+      <p>To help us respond faster, include your iOS version, iPhone model, and what you were doing when the issue occurred.</p>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap reveal">
+    <img src="../assets/icon.png" alt="Deficit Lab app icon" width="84" height="84" loading="lazy">
+    <h2>Lascia che l’allenamento guidi <span class="hl">la tua nutrizione.</span></h2>
+    <p>Start your first workout and log your first meal—your daily balance does the rest.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6804208154">Scarica su App&nbsp;Store</a>
+  </div>
+</section>
+
+</main>
+
 <footer>
   <div class="wrap">
-    <span>© 2026 Nutri-Fit</span>
-    <span><a href="../privacy/#en">Informativa sulla privacy</a> · <a href="mailto:abdelhafid.younes@gmail.com">Contact</a></span>
+    <a href="../privacy/#en">Privacy</a>
+    <a href="mailto:abdelhafid.younes@gmail.com">Contatti</a>
+    <a href="../" lang="fr">Français</a><a href="../es/" lang="es">Español</a><a href="../de/" lang="de">Deutsch</a><a href="../it/" lang="it">Italiano</a><a href="../pt/" lang="pt">Português</a>
+    <span class="sp"></span>
+    <span>© 2026 Abdelhafid Younes</span>
   </div>
 </footer>
+
+<script>
+(function(){
+  var SPENT=2668, LOW=SPENT-250, HIGH=SPENT+250, RING=Math.ceil(LOW/10)*10, C=263.9;
+  var steps=[
+    {kcal:0,    p:0,   g:0,   l:0},
+    {kcal:334,  p:18,  g:44,  l:9},
+    {kcal:816,  p:81,  g:96,  l:17},
+    {kcal:1172, p:95,  g:138, l:36},
+    {kcal:2339, p:151, g:228, l:84}
+  ];
+  var goals={p:135,g:366,l:74};
+  var el=function(id){return document.getElementById(id)};
+  var meals=el("meals").children, shown=0;
+  var still=window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function paint(kcal){
+    var k=Math.round(kcal);
+    el("eaten").textContent=k;
+    el("pct").innerHTML=Math.round(k/RING*100)+"%";
+    var lo=Math.ceil(Math.max(0,LOW-k)/10)*10, hi=Math.floor(Math.max(0,HIGH-k)/10)*10;
+    el("left").textContent=lo+" a "+hi+" kcal per restare nella tua zona.";
+    el("bal").textContent="−"+(SPENT-k);
+  }
+  function show(i,instant){
+    var s=steps[i], from=shown;
+    el("ring").style.strokeDashoffset=C*(1-Math.min(s.kcal/RING,1));
+    ["p","g","l"].forEach(function(k){
+      el(k).textContent=s[k]+" g";
+      el(k+"b").style.width=Math.min(100,s[k]/goals[k]*100)+"%";
+    });
+    for(var m=0;m<meals.length;m++){
+      meals[m].classList.toggle("off",m>=i);
+      meals[m].classList.toggle("now",m===i-1 && !instant);
+    }
+    if(instant){ shown=s.kcal; paint(shown); return; }
+    var t0=performance.now();
+    (function roll(t){
+      var k=Math.min(1,(t-t0)/900), e=1-Math.pow(1-k,3);
+      shown=from+(s.kcal-from)*e; paint(shown);
+      if(k<1) requestAnimationFrame(roll);
+    })(t0);
+  }
+  if(still){ show(steps.length-1,true); }
+  else{
+    var i=0; show(0,true);
+    setInterval(function(){
+      if(document.hidden) return;
+      i=(i+1)%steps.length;
+      show(i,i===0);
+    }, 2400);
+  }
+
+  var els=document.querySelectorAll(".reveal");
+  if(!("IntersectionObserver" in window) || still){
+    els.forEach(function(e){e.classList.add("in")}); return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  },{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>
