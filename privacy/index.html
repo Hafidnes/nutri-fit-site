@@ -168,38 +168,19 @@ retrouvés hors connexion ; « Supprimer toutes mes données » les efface.</p>
       </section>
       <section class="block" id="fr-diagnostics-et-statistiques-anonymes">
         <h2>Diagnostics et statistiques anonymes</h2>
-        <p>Ces envois facultatifs sont <strong>désactivés par défaut</strong>. Rien ne
-part tant que vous ne l'avez pas accepté : Nutri-Fit vous pose la question une fois —
-« Aider à améliorer Nutri-Fit ? ». Jusqu'à la version 1.1.0 (40) incluse, qui ne pose pas
-encore cette question, l'envoi ne démarre qu'après votre activation dans les Réglages.
-Un seul interrupteur, dans Réglages → Données et
-confidentialité → « Diagnostics et statistiques anonymes », vous permet de changer d'avis
-à tout moment ; il vaut pour les deux services ci-dessous, tous deux hébergés dans
-l'Union européenne.</p>
-<p><strong>Statistiques d'usage — <a href="https://posthog.com/privacy">PostHog</a>.</strong>
-Des noms d'actions pris dans une liste fermée (par exemple « séance terminée » ou
-« aliment ajouté ») et quelques propriétés techniques (source de l'action, version de
-l'app, modèle d'appareil, version d'iOS), rattachés à un identifiant aléatoire propre à
-l'installation. Aucun profil de personne n'est créé ; il n'y a ni capture d'écran, ni
-enregistrement de session.</p>
-<p><strong>Diagnostics de plantage — <a href="https://sentry.io/privacy/">Sentry</a>.</strong>
-Lorsqu'une erreur survient, Nutri-Fit reconstruit un rapport réduit : la version de
-l'app, le type technique de l'erreur et la pile d'appels. Le message d'origine, le
-contexte de l'appareil et les requêtes réseau n'y figurent pas. Sentry reçoit aussi, à
-chaque utilisation, un signal technique indiquant si l'app s'est fermée normalement
-(version de l'app, sans contenu) : il sert à mesurer la part d'utilisations sans plantage.
-Jusqu'à la version 1.1.0 (40) incluse, le rapport de plantage comprend aussi le message de
-l'erreur, le contexte technique de l'appareil (modèle, version d'iOS), un journal technique
-des derniers événements de l'app et, pour une partie des utilisations, des mesures de
-performance.</p>
+        <p>Depuis la version 1.3.2, les deux services ci-dessous — tous deux hébergés dans l'Union européenne — disposent de deux interrupteurs distincts dans Réglages → Données et confidentialité :</p>
+<p><strong>Statistiques d'usage — <a href="https://posthog.com/privacy">PostHog</a> (désactivé par défaut).</strong>
+Rien ne part tant que vous ne l'avez pas accepté : Nutri-Fit vous pose la question une fois — « Aider à améliorer Nutri-Fit ? » — et vous pouvez modifier ce choix à tout moment. Des noms d'actions pris dans une liste fermée (par exemple « séance terminée » ou « aliment ajouté ») et quelques propriétés techniques (source de l'action, version de l'app, modèle d'appareil, version d'iOS) sont rattachés à un identifiant aléatoire propre à l'installation. Aucun profil de personne n'est créé ; il n'y a ni capture d'écran, ni enregistrement de session.</p>
+<p><strong>Diagnostics de plantage — <a href="https://sentry.io/privacy/">Sentry</a> (activé par défaut, désactivable à tout moment).</strong>
+Afin de détecter et corriger rapidement les plantages techniques, les rapports de plantage anonymes sont activés par défaut et désactivables à tout moment dans Réglages → Données et confidentialité → « Rapports de plantage anonymes ». Lorsqu'une erreur survient, Nutri-Fit reconstruit un rapport réduit : la version de l'app, le type technique de l'erreur et la pile d'appels. Le message d'origine, le contexte de l'appareil et les requêtes réseau n'y figurent pas. Sentry reçoit aussi, à chaque utilisation, un signal technique indiquant si l'app s'est fermée normalement (version de l'app, sans contenu) afin de mesurer la stabilité de l'application.</p>
 <p>Ces envois ne contiennent <strong>ni donnée de santé, ni contenu saisi (repas,
 séances, pesées), ni nom, ni adresse e-mail</strong>, et ne servent jamais à de la
 publicité. Comme pour toute connexion Internet, ces prestataires reçoivent des
 informations techniques de connexion, notamment l'adresse IP.</p>
       </section>
       <section class="block" id="fr-abonnement-premium">
-        <h2>Abonnement Premium</h2>
-        <p>Le paiement de l'abonnement « Nutri-Fit Premium » est traité par Apple (App Store) :
+        <h2>Abonnement Premium et Accès à vie</h2>
+        <p>Le paiement de « Nutri-Fit Premium » (abonnement mensuel, annuel ou achat unique Accès à vie) est traité par Apple (App Store) :
 nous n'avons jamais accès à vos informations de paiement. Pour vérifier l'achat et
 l'état de l'abonnement, Nutri-Fit utilise
 <a href="https://www.revenuecat.com/privacy">RevenueCat</a>, qui reçoit les informations
@@ -293,35 +274,19 @@ loaded from Open Food Facts servers. Scanned or created products are kept on you
       </section>
       <section class="block" id="en-anonymous-diagnostics-and-statistics">
         <h2>Anonymous diagnostics and statistics</h2>
-        <p>These optional transmissions are <strong>off by default</strong>. Nothing is sent
-until you accept: Nutri-Fit asks you once — "Help improve Nutri-Fit?". Up to and
-including version 1.1.0 (40), which does not ask this question yet, sending only starts
-after you turn it on in Settings. A single
-switch, in Settings → Data and privacy → "Anonymous diagnostics and statistics", lets you
-change your mind at any time; it covers both services below, both hosted in the European
-Union.</p>
-<p><strong>Usage statistics — <a href="https://posthog.com/privacy">PostHog</a>.</strong>
-Action names taken from a closed list (such as "workout completed" or "food logged") and
-a few technical properties (where the action came from, app version, device model, iOS
-version), attached to a random identifier specific to the installation. No person
-profile is created; there is no screen capture and no session recording.</p>
-<p><strong>Crash diagnostics — <a href="https://sentry.io/privacy/">Sentry</a>.</strong>
-When an error occurs, Nutri-Fit rebuilds a reduced report: the app version, the
-technical type of the error and the call stack. The original message, the device context
-and network requests are not included. On each use, Sentry also receives a technical
-signal saying whether the app closed normally (app version, no content): it is used to
-measure the share of crash-free sessions. Up to and including version 1.1.0 (40), the
-crash report also includes the error message, the technical context of the device (model,
-iOS version), a technical log of the app's latest events and, for a share of uses,
-performance measurements.</p>
+        <p>Starting with version 1.3.2, the two services below — both hosted in the European Union — are controlled by two separate switches in Settings → Data and privacy:</p>
+<p><strong>Usage statistics — <a href="https://posthog.com/privacy">PostHog</a> (off by default).</strong>
+Nothing is sent until you opt in: Nutri-Fit asks you once — "Help improve Nutri-Fit?" — and you can change your mind anytime. Action names taken from a closed list (such as "workout completed" or "food logged") and a few technical properties (where the action came from, app version, device model, iOS version) are attached to a random identifier specific to the installation. No person profile is created; there is no screen capture and no session recording.</p>
+<p><strong>Crash diagnostics — <a href="https://sentry.io/privacy/">Sentry</a> (on by default, opt-out anytime).</strong>
+To detect and fix crashes quickly, anonymous technical crash reports are enabled by default and can be turned off anytime in Settings → Data and privacy → "Anonymous crash reports". When an error occurs, Nutri-Fit rebuilds a reduced report: the app version, the technical type of the error and the call stack. The original message, device context and network requests are not included. On each use, Sentry also receives a technical signal saying whether the app closed normally (app version, no content) to measure crash-free stability.</p>
 <p>These transmissions contain <strong>no health data, no content you enter (meals,
 workouts, weigh-ins), no name and no email address</strong>, and are never used for
 advertising. Like any Internet connection, these providers receive technical connection
 information, including the IP address.</p>
       </section>
       <section class="block" id="en-premium-subscription">
-        <h2>Premium subscription</h2>
-        <p>Payment for the "Nutri-Fit Premium" subscription is processed by Apple (App Store):
+        <h2>Premium subscription &amp; Lifetime access</h2>
+        <p>Payment for "Nutri-Fit Premium" / "Deficit Lab Premium" (monthly, yearly, or one-time Lifetime purchase) is processed by Apple (App Store):
 we never have access to your payment information. To verify the purchase and the
 subscription status, Nutri-Fit uses
 <a href="https://www.revenuecat.com/privacy">RevenueCat</a>, which receives the

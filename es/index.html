@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1311">
+<title>Nutri-Fit — Diario de gimnasio y contador de calorías para iPhone y Apple Watch</title>
+<meta name="description" content="Pierde grasa o gana músculo sin adivinar: entrenamientos, calorías, macros y fecha estimada de tu meta en una sola app, sin cuenta ni anuncios.">
+<link rel="canonical" href="https://hafidnes.github.io/nutri-fit-site/es/">
+<link rel="alternate" hreflang="fr" href="https://hafidnes.github.io/nutri-fit-site/">
+<link rel="alternate" hreflang="en" href="https://hafidnes.github.io/nutri-fit-site/en/">
+<link rel="alternate" hreflang="es" href="https://hafidnes.github.io/nutri-fit-site/es/">
+<link rel="alternate" hreflang="de" href="https://hafidnes.github.io/nutri-fit-site/de/">
+<link rel="alternate" hreflang="it" href="https://hafidnes.github.io/nutri-fit-site/it/">
+<link rel="alternate" hreflang="pt" href="https://hafidnes.github.io/nutri-fit-site/pt/">
+<link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/nutri-fit-site/">
+<meta property="og:title" content="Nutri-Fit — Diario de gimnasio y contador de calorías para iPhone y Apple Watch">
+<meta property="og:description" content="Pierde grasa o gana músculo sin adivinar: entrenamientos, calorías, macros y fecha estimada de tu meta en una sola app, sin cuenta ni anuncios.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hafidnes.github.io/nutri-fit-site/es/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://hafidnes.github.io/nutri-fit-site/assets/og.png">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<style>
+  :root{--bg:#0c1311;--bg-2:#111a17;--card:#141e1b;--ink:#eef5f1;--ink-2:#b3c2bb;--muted:#8a9a93;--line:#22312c;--accent:#3ee69a;--on-accent:#062117;--mint:#a9f1d1;--round:"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  @media (prefers-color-scheme:light){:root{--bg:#f4f7f4;--bg-2:#e9f0eb;--card:#ffffff;--ink:#15251f;--ink-2:#4a5b54;--muted:#6c7c75;--line:#dde6e0;--accent:#08764e;--on-accent:#ffffff}}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:68rem;margin:0 auto;padding:0 1.4rem}
+  nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(16px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:1.2rem;height:3.8rem}
+  .brand{display:flex;align-items:center;gap:.65rem;font:800 1.05rem/1 var(--round);text-decoration:none;margin-right:auto}
+  .brand img{border-radius:8px}
+  .links{display:flex;align-items:center;gap:1rem;font-size:.9rem;color:var(--ink-2)}
+  .links a{text-decoration:none}
+  .links a:hover{color:var(--ink)}
+  .langs{font-size:.82rem;opacity:.85}
+  .btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:700;border-radius:999px;padding:.85rem 1.5rem;font-size:.98rem;transition:transform .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn.small{padding:.52rem 1.05rem;font-size:.88rem}
+  header.hero{padding:5rem 0 4rem;text-align:center}
+  .eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem}
+  h1{font:800 clamp(2.2rem,5vw,3.6rem)/1.06 var(--round);margin:0 auto 1.2rem;max-width:18ch;letter-spacing:-.02em}
+  .hl{color:var(--accent)}
+  .lead{font-size:1.12rem;color:var(--ink-2);max-width:38rem;margin:0 auto 2rem}
+  .meta{margin-top:1.1rem;font-size:.88rem;color:var(--muted)}
+  section{padding:4.2rem 0}
+  section.tint{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .head{max-width:42rem;margin-bottom:2.2rem}
+  .head h2{font:800 clamp(1.6rem,3.2vw,2.2rem)/1.15 var(--round);margin:0 0 .6rem}
+  .head p{margin:0;color:var(--ink-2)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem}
+  .feat{background:var(--card);border:1px solid var(--line);border-radius:1.3rem;padding:1.4rem}
+  .feat h3{font:750 1.05rem/1.25 var(--round);margin:0 0 .45rem}
+  .feat p{margin:0;color:var(--ink-2);font-size:.95rem}
+  .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.1rem;max-width:54rem}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:1.5rem;padding:1.7rem}
+  .plan.plus{border-color:var(--accent);box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 35%,transparent)}
+  .plan h3{margin:0 0 .35rem;font:800 1.2rem/1.2 var(--round)}
+  .price{font:800 1.15rem/1.2 var(--round);color:var(--accent);margin-bottom:1rem}
+  .also{font-size:.9rem;color:var(--muted);margin:0 0 .6rem}
+  .plan ul{margin:0;padding-left:1.15rem;display:grid;gap:.45rem;color:var(--ink-2);font-size:.95rem}
+  .note{margin-top:1.2rem;font-size:.88rem;color:var(--muted);max-width:50rem}
+  footer{padding:2.5rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+  @media (max-width:740px){.links a:not(.langs a){display:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="../assets/icon.png" alt="" width="32" height="32">Nutri-Fit</a>
+    <div class="links">
+      <a href="#features">Funciones</a>
+      <a href="#premium">Premium</a>
+      <span class="langs"><a href="../" lang="fr">FR</a> · <a href="../en/" lang="en">EN</a> · <a href="../de/" lang="de">DE</a> · <a href="../it/" lang="it">IT</a> · <a href="../pt/" lang="pt">PT</a></span>
+    </div>
+    <a class="btn small" href="https://apps.apple.com/app/id6804208154">Descargar</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">Diario de gimnasio y contador de calorías</span>
+    <h1>Ingerido − gastado <span class="eq">= <span class="hl">balance.</span></span></h1>
+    <p class="lead">Pierde grasa o gana músculo sin adivinar: Nutri-Fit reúne tus sesiones de fuerza, tus calorías y la fecha estimada de tu objetivo en iPhone y Apple Watch.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6804208154">Descargar en el App&nbsp;Store</a>
+    <p class="meta">Gratis · 7 días gratis (anual) o Acceso de por vida · iPhone &amp; Apple&nbsp;Watch · iOS&nbsp;17+</p>
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <div class="head">
+      <h2>Todo lo que necesitas, sin fricción.</h2>
+      <p>Diseñada para registrar una serie o una comida en segundos, en el gimnasio o en casa.</p>
+    </div>
+    <div class="grid">
+      <div class="feat"><h3>Ecuación energética en vivo</h3><p>Consulta tus calorías ingeridas, gastadas y tu presupuesto de déficit semanal de 7 días en un vistazo.</p></div>
+      <div class="feat"><h3>Diario de gimnasio rápido</h3><p>Plantillas probadas (Full body, PPL, Torso-Pierna, 5×5), calculadora visual de discos y temporizador flotante.</p></div>
+      <div class="feat"><h3>Mapa muscular anatómico</h3><p>Visualiza los grupos musculares trabajados en los últimos 7 días y comparte tu resumen vertical 9:16.</p></div>
+      <div class="feat"><h3>Escáner de códigos de barras</h3><p>Escanea productos (Open Food Facts), busca 100 alimentos ilustrados o copia las comidas de ayer en 1 toque.</p></div>
+      <div class="feat"><h3>Widgets y Apple Watch</h3><p>Registra agua, series y descansos desde la pantalla de inicio, Live Activity, Dynamic Island o tu muñeca.</p></div>
+      <div class="feat"><h3>Privacidad real</h3><p>Sin cuenta ni anuncios. Todo se guarda en tu iPhone con exportación JSON/CSV. Sentry desactivable en Ajustes; PostHog desactivado por defecto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="premium" class="tint">
+  <div class="wrap">
+    <div class="head">
+      <h2>Lo esencial es gratis. Premium acelera tus resultados.</h2>
+      <p>Tu diario básico y la exportación siempre son gratuitos. Premium desbloquea las proyecciones y análisis avanzados.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Nutri-Fit</h3>
+        <div class="price">Gratis</div>
+        <ul><li>Rutinas guiadas y registro de series</li><li>Diario de comidas y escáner</li><li>Balance energético diario</li><li>Apple Watch y Widgets interactivos</li><li>Exportación JSON y CSV</li></ul>
+      </div>
+      <div class="plan plus">
+        <h3>Nutri-Fit Premium</h3>
+        <div class="price">7 días gratis (anual) · o De por vida</div>
+        <p class="also">Todo lo gratuito, más:</p>
+        <ul><li>Proyección interactiva con fecha hacia tu peso objetivo</li><li>Resumen semanal y curvas de fuerza con detección de mesetas</li><li>Coach de fuerza a 60 días y equilibrio muscular</li><li>Comidas favoritas y registro por foto o texto en el dispositivo</li></ul>
+        <p style="margin-top:1.3rem"><a class="btn small" href="https://apps.apple.com/app/id6804208154">Probar 7 días gratis en iPhone</a></p>
+      </div>
+    </div>
+    <p class="note">Planes Anual (7 días gratis), Mensual sin permanencia o Acceso de por vida (pago único). Precios exactos visibles en la app.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Nutri-Fit</span>
+    <span><a href="../privacy/#en">Política de privacidad</a> · <a href="mailto:abdelhafid.younes@gmail.com">Contact</a></span>
+  </div>
+</footer>
+</body>
+</html>

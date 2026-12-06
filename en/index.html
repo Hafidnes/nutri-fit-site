@@ -8,6 +8,10 @@
 <link rel="canonical" href="https://hafidnes.github.io/nutri-fit-site/en/">
 <link rel="alternate" hreflang="fr" href="https://hafidnes.github.io/nutri-fit-site/">
 <link rel="alternate" hreflang="en" href="https://hafidnes.github.io/nutri-fit-site/en/">
+<link rel="alternate" hreflang="es" href="https://hafidnes.github.io/nutri-fit-site/es/">
+<link rel="alternate" hreflang="de" href="https://hafidnes.github.io/nutri-fit-site/de/">
+<link rel="alternate" hreflang="it" href="https://hafidnes.github.io/nutri-fit-site/it/">
+<link rel="alternate" hreflang="pt" href="https://hafidnes.github.io/nutri-fit-site/pt/">
 <link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/nutri-fit-site/">
 <meta property="og:title" content="Deficit Lab — Eaten − burned = balance">
 <meta property="og:description" content="Your workout log and food diary in one overview, on iPhone and Apple Watch. No account, no ads.">
@@ -50,12 +54,12 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"Is Deficit Lab free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your workouts, food diary, energy balance, Apple Watch app, personal records and data export are free with no time limit. Deficit Lab Premium is an optional subscription with a free trial for deeper analytics."}},
+        {"@type":"Question","name":"Is Deficit Lab free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your workouts, food diary, energy balance, Apple Watch app, personal records and data export are free with no time limit. Deficit Lab Premium is optional (7-day free trial on Yearly, flexible Monthly, or one-time Lifetime access) and adds dated goal projection and deeper analytics."}},
         {"@type":"Question","name":"How is the energy balance calculated?","acceptedAnswer":{"@type":"Answer","text":"It is the difference between what you ate in your food diary and your estimated daily expenditure, including active calories read from Apple Health if you grant permission."}},
         {"@type":"Question","name":"Where do nutrition facts come from?","acceptedAnswer":{"@type":"Answer","text":"From a built-in catalog for everyday foods, and from Open Food Facts for online searches and barcode scans."}},
         {"@type":"Question","name":"Do I need an Apple Watch?","acceptedAnswer":{"@type":"Answer","text":"No. Everything works on iPhone alone. The Watch app adds wrist workout logging and a watch face complication."}},
         {"@type":"Question","name":"How do I cancel my subscription?","acceptedAnswer":{"@type":"Answer","text":"Open Deficit Lab Premium in Settings and tap Manage subscription, or go to iPhone Settings, your Apple ID name, then Subscriptions."}},
-        {"@type":"Question","name":"Does my data leave my device?","acceptedAnswer":{"@type":"Answer","text":"Your meals, workouts, and weigh-ins stay on your device. Food searches and barcodes go to Open Food Facts, subscriptions are verified via RevenueCat, and optional PostHog and Sentry diagnostics are off by default."}}
+        {"@type":"Question","name":"Does my data leave my device?","acceptedAnswer":{"@type":"Answer","text":"Your meals, workouts, and weigh-ins stay on your device. Food searches and barcodes go to Open Food Facts, purchases are verified via RevenueCat, anonymous technical crash reports (Sentry) can be disabled anytime in Settings, and usage statistics (PostHog) are off by default."}}
       ]
     }
   ]
@@ -287,7 +291,13 @@
       <a href="#nutrition">Nutrition</a>
       <a href="#premium">Premium</a>
       <a href="#faq">FAQ</a>
-      <a href="../" lang="fr" aria-label="Version française — Nutri-Fit">FR</a>
+      <span class="langs" aria-label="Languages">
+        <a href="../" lang="fr">FR</a> ·
+        <a href="../es/" lang="es">ES</a> ·
+        <a href="../de/" lang="de">DE</a> ·
+        <a href="../it/" lang="it">IT</a> ·
+        <a href="../pt/" lang="pt">PT</a>
+      </span>
     </div>
     <a class="btn small" href="https://apps.apple.com/app/id6804208154">Download</a>
   </div>
@@ -303,7 +313,7 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.21 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.7.71 2.87.69 1.19-.02 1.94-1.08 2.66-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.34-3.54ZM14.2 6.1c.61-.74 1.02-1.77.91-2.8-.88.04-1.94.59-2.57 1.33-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.23Z"/></svg>
         Download on the App&nbsp;Store
       </a>
-      <p class="meta">Free, 7-day (monthly) or 14-day (yearly) free trial · iPhone &amp; Apple&nbsp;Watch · iOS&nbsp;17+</p>
+      <p class="meta">Free · 7-day free trial (yearly) or Lifetime access · iPhone &amp; Apple&nbsp;Watch · iOS&nbsp;17+</p>
     </div>
 
     <div class="stage" role="img" aria-label="Animated preview: the Nutrition tab fills up meal by meal while your daily energy balance updates.">
@@ -499,8 +509,8 @@
       </div>
       <div class="feat reveal">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.1 7.5 9.5 4.4-1.4 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg></div>
-        <h3>Opt-in diagnostics</h3>
-        <p>Usage stats and crash diagnostics are off by default and exclude all meals, workouts, and body metrics.</p>
+        <h3>Privacy you control</h3>
+        <p>Usage analytics (PostHog) are off by default. Anonymous technical crash reports (Sentry) can be disabled anytime in Settings — never meals, workouts, or body metrics.</p>
       </div>
     </div>
     <p class="note reveal">Full details, including third-party services, are in our <a href="../privacy/#en">privacy policy</a>.</p>
@@ -528,19 +538,20 @@
       </div>
       <div class="plan plus">
         <h3>Deficit Lab Premium</h3>
-        <div class="price">7- or 14-day free trial</div>
+        <div class="price">7-day free trial (yearly) · or Lifetime</div>
         <p class="also">Everything in Free, plus:</p>
         <ul>
+          <li>Interactive dated weight goal projection</li>
           <li>Full daily coach guidance</li>
           <li>Weekly energy &amp; training review</li>
           <li>Exercise strength curves &amp; plateau spotting</li>
           <li>Muscle group balance breakdown</li>
-          <li>On-device AI meal entry from photo or text</li>
-          <li>Saved favorite meals</li>
+          <li>On-device AI meal entry from photo or text &amp; saved favorites</li>
         </ul>
+        <p style="margin-top:1.25rem"><a class="btn small" href="https://apps.apple.com/app/id6804208154">Start 7-day free trial on iPhone</a></p>
       </div>
     </div>
-    <p class="note reveal">Monthly and yearly plans auto-renew through your Apple Account. Exact pricing in your local currency is shown in the app before purchase.</p>
+    <p class="note reveal">Yearly (7-day free trial), flexible Monthly, or one-time Lifetime purchase. Exact pricing in your local currency is shown in the app before purchase.</p>
   </div>
 </section>
 

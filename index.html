@@ -8,6 +8,10 @@
 <link rel="canonical" href="https://hafidnes.github.io/nutri-fit-site/">
 <link rel="alternate" hreflang="fr" href="https://hafidnes.github.io/nutri-fit-site/">
 <link rel="alternate" hreflang="en" href="https://hafidnes.github.io/nutri-fit-site/en/">
+<link rel="alternate" hreflang="es" href="https://hafidnes.github.io/nutri-fit-site/es/">
+<link rel="alternate" hreflang="de" href="https://hafidnes.github.io/nutri-fit-site/de/">
+<link rel="alternate" hreflang="it" href="https://hafidnes.github.io/nutri-fit-site/it/">
+<link rel="alternate" hreflang="pt" href="https://hafidnes.github.io/nutri-fit-site/pt/">
 <link rel="alternate" hreflang="x-default" href="https://hafidnes.github.io/nutri-fit-site/">
 <meta property="og:title" content="Nutri-Fit — Mangé − dépensé = balance">
 <meta property="og:description" content="Carnet de musculation et journal alimentaire dans un seul bilan, sur iPhone et Apple Watch. Sans compte, sans publicité.">
@@ -50,14 +54,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"Nutri-Fit est-elle gratuite ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Vos séances, votre journal alimentaire, la balance, l'Apple Watch, vos records et l'export de vos données sont gratuits, sans limite de temps. Nutri-Fit Premium est un abonnement facultatif avec essai gratuit qui ajoute les analyses."}},
+        {"@type":"Question","name":"Nutri-Fit est-elle gratuite ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Vos séances, votre journal alimentaire, la balance, l'Apple Watch, vos records et l'export de vos données sont gratuits, sans limite de temps. Nutri-Fit Premium est facultatif (essai gratuit 7 jours sur l'annuel, mensuel sans engagement ou Accès à vie) et ajoute la projection datée, les bilans et l'analyse."}},
         {"@type":"Question","name":"Comment la balance est-elle calculée ?","acceptedAnswer":{"@type":"Answer","text":"C'est la différence entre ce que vous avez mangé, d'après votre journal, et votre dépense estimée de la journée, avec les calories actives d'Apple Santé si vous l'autorisez."}},
         {"@type":"Question","name":"D'où viennent les valeurs nutritionnelles ?","acceptedAnswer":{"@type":"Answer","text":"D'un catalogue intégré à l'app pour les aliments courants, et de la base ouverte Open Food Facts pour les recherches en ligne et les codes-barres."}},
         {"@type":"Question","name":"Ai-je besoin d'une Apple Watch ?","acceptedAnswer":{"@type":"Answer","text":"Non. Tout fonctionne sur l'iPhone seul. La montre ajoute le suivi de la séance au poignet et une complication pour vos cadrans."}},
         {"@type":"Question","name":"Nutri-Fit existe-t-elle sur iPad ou sur Mac ?","acceptedAnswer":{"@type":"Answer","text":"Nutri-Fit est conçue pour l'iPhone, avec iOS 17 ou une version ultérieure, et pour l'Apple Watch."}},
         {"@type":"Question","name":"J'ai changé d'iPhone, comment retrouver Premium ?","acceptedAnswer":{"@type":"Answer","text":"Ouvrez les Réglages de Nutri-Fit, puis Nutri-Fit Premium, et touchez Restaurer mes achats."}},
         {"@type":"Question","name":"Comment résilier l'abonnement ?","acceptedAnswer":{"@type":"Answer","text":"Depuis l'écran Nutri-Fit Premium, touchez Gérer mon abonnement, ou passez par l'app Réglages de l'iPhone, votre nom, puis Abonnements."}},
-        {"@type":"Question","name":"Est-ce que mes données partent quelque part ?","acceptedAnswer":{"@type":"Answer","text":"Vos repas, séances et pesées restent sur votre appareil. Les recherches et codes-barres sont envoyés à Open Food Facts, l'abonnement est vérifié par RevenueCat, et les diagnostics PostHog et Sentry sont désactivés par défaut."}},
+        {"@type":"Question","name":"Est-ce que mes données partent quelque part ?","acceptedAnswer":{"@type":"Answer","text":"Vos repas, séances et pesées restent sur votre appareil. Les recherches et codes-barres sont envoyés à Open Food Facts, l'abonnement est vérifié par RevenueCat, les rapports de plantage techniques anonymes (Sentry) sont désactivables dans Réglages et les statistiques d'usage (PostHog) sont désactivées par défaut."}},
         {"@type":"Question","name":"Comment sauvegarder ou exporter mes données ?","acceptedAnswer":{"@type":"Answer","text":"Dans Réglages, Données et confidentialité, puis Sauvegarde & restauration, vous pouvez exporter une copie JSON ou CSV et restaurer une sauvegarde locale."}},
         {"@type":"Question","name":"Nutri-Fit remplace-t-elle un suivi médical ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les calories, la dépense et la balance sont des estimations destinées à vous repérer."}}
       ]
@@ -302,7 +306,13 @@
       <a href="#nutrition">Nutrition</a>
       <a href="#premium">Premium</a>
       <a href="#questions">Questions</a>
-      <a href="en/" lang="en" aria-label="English version — Deficit Lab">EN</a>
+      <span class="langs" aria-label="Langues">
+        <a href="en/" lang="en">EN</a> ·
+        <a href="es/" lang="es">ES</a> ·
+        <a href="de/" lang="de">DE</a> ·
+        <a href="it/" lang="it">IT</a> ·
+        <a href="pt/" lang="pt">PT</a>
+      </span>
     </div>
     <a class="btn small" href="https://apps.apple.com/app/id6804208154">Télécharger</a>
   </div>
@@ -318,7 +328,7 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.21 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.7.71 2.87.69 1.19-.02 1.94-1.08 2.66-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.34-3.54ZM14.2 6.1c.61-.74 1.02-1.77.91-2.8-.88.04-1.94.59-2.57 1.33-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.23Z"/></svg>
         Télécharger sur l'App&nbsp;Store
       </a>
-      <p class="meta">Gratuit, essai Premium 7&nbsp;jours (mensuel) ou 14&nbsp;jours (annuel) · iPhone et Apple&nbsp;Watch · iOS&nbsp;17+</p>
+      <p class="meta">Gratuit · Essai Premium 7&nbsp;jours (annuel) ou Accès à vie · iPhone &amp; Apple&nbsp;Watch · iOS&nbsp;17+</p>
     </div>
 
     <div class="stage" role="img" aria-label="Démonstration animée : l'onglet Nutrition se remplit au fil des repas de la journée, et la balance du jour se met à jour.">
@@ -514,8 +524,8 @@
       </div>
       <div class="feat reveal">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.1 7.5 9.5 4.4-1.4 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg></div>
-        <h3>Statistiques facultatives</h3>
-        <p>Le partage de statistiques d'usage et de diagnostics est désactivé par défaut. Rien ne part sans votre accord, et un réglage permet de changer d'avis.</p>
+        <h3>Confidentialité maîtrisée</h3>
+        <p>Les statistiques d'usage (PostHog) sont désactivées par défaut. Les rapports de plantage techniques anonymes (Sentry) sont désactivables à tout moment dans Réglages, sans aucune donnée de santé.</p>
       </div>
     </div>
     <p class="note reveal">Le détail, prestataires compris, est dans la <a href="privacy/">politique de confidentialité</a>.</p>
@@ -543,19 +553,20 @@
       </div>
       <div class="plan plus">
         <h3>Nutri-Fit Premium</h3>
-        <div class="price">Abonnement</div>
+        <div class="price">7 jours gratuits (annuel) · ou À vie</div>
         <p class="also">Tout ce qui est gratuit, et en plus&nbsp;:</p>
         <ul>
-          <li>Coach quotidien complet&nbsp;: tous vos conseils du jour, pas seulement le premier</li>
-          <li>Bilan de la semaine</li>
-          <li>Courbes par exercice et repérage des plateaux</li>
-          <li>Équilibre musculaire</li>
-          <li>Repas ajouté depuis une photo ou une phrase</li>
-          <li>Repas favoris</li>
+          <li>Projection datée interactive de votre poids objectif</li>
+          <li>Coach quotidien complet&nbsp;: tous vos conseils du jour</li>
+          <li>Bilan de la semaine &amp; courbes par exercice avec détection de plateaux</li>
+          <li>Équilibre musculaire avancé</li>
+          <li>Repas ajouté depuis une photo ou une phrase (IA locale)</li>
+          <li>Repas favoris en un tap</li>
         </ul>
+        <p style="margin-top:1.25rem"><a class="btn small" href="https://apps.apple.com/app/id6804208154">Essayer gratuitement sur iPhone</a></p>
       </div>
     </div>
-    <p class="note reveal">Premium est un abonnement mensuel ou annuel. Son prix s'affiche dans l'app, dans votre monnaie&nbsp;: il varie selon le pays. L'abonnement se gère et se résilie depuis votre compte Apple.</p>
+    <p class="note reveal">Formules Annuelle (essai gratuit 7 jours), Mensuelle sans engagement ou Accès à vie (achat unique sans abonnement). Les prix exacts dans votre devise s'affichent dans l'app avant paiement.</p>
   </div>
 </section>
 
@@ -593,7 +604,7 @@
       </details>
       <details>
         <summary>Est-ce que mes données partent quelque part&nbsp;?</summary>
-        <p>Vos repas, séances et pesées restent sur votre appareil. Les recherches d'aliments et les codes-barres sont envoyés à Open&nbsp;Food&nbsp;Facts. L'achat et l'état de l'abonnement sont vérifiés par RevenueCat avec un identifiant aléatoire. Et seulement si vous l'acceptez, Nutri-Fit envoie des statistiques d'usage via PostHog et des diagnostics de plantage via Sentry, tous deux hébergés dans l'Union européenne, sans le contenu de vos repas, de vos séances ni de vos mesures. Le détail est dans la <a href="privacy/">politique de confidentialité</a>.</p>
+        <p>Vos repas, séances et pesées restent sur votre appareil. Les recherches d'aliments et les codes-barres sont envoyés à Open&nbsp;Food&nbsp;Facts. L'achat et l'état de l'abonnement sont vérifiés par RevenueCat avec un identifiant aléatoire. Les rapports de plantage techniques anonymes (Sentry, UE) sont activés par défaut et désactivables à tout moment dans Réglages ; les statistiques d'usage (PostHog, UE) restent désactivées par défaut tant que vous ne les activez pas. Le détail est dans la <a href="privacy/">politique de confidentialité</a>.</p>
       </details>
       <details>
         <summary>Comment sauvegarder ou exporter mes données&nbsp;?</summary>
