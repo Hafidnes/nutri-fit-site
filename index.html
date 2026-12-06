@@ -293,6 +293,15 @@
     .reveal{opacity:1;transform:none;transition:none}
     .feat,.btn,.meal,.ring .val,.macros u s{transition:none}
   }
+
+  .langs{display:inline-flex;align-items:center;gap:.25rem;background:var(--bg-2);border:1px solid var(--line);border-radius:999px;padding:.2rem .35rem;font-size:.78rem;font-weight:700}
+  .langs a{padding:.22rem .48rem;border-radius:999px;text-decoration:none;color:var(--ink-2)}
+  .langs a:hover{background:var(--card);color:var(--ink)}
+  .langs a.cur{background:var(--accent);color:var(--on-accent)}
+  .trust{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.25rem}
+  .trust span{display:inline-flex;align-items:center;gap:.35rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .75rem;font-size:.82rem;font-weight:600;color:var(--ink-2)}
+  @media (max-width:740px){.langs{margin-left:auto}}
+
 </style>
 </head>
 <body>
@@ -306,13 +315,7 @@
       <a href="#nutrition">Nutrition</a>
       <a href="#premium">Premium</a>
       <a href="#questions">Questions</a>
-      <span class="langs" aria-label="Langues">
-        <a href="en/" lang="en">EN</a> ·
-        <a href="es/" lang="es">ES</a> ·
-        <a href="de/" lang="de">DE</a> ·
-        <a href="it/" lang="it">IT</a> ·
-        <a href="pt/" lang="pt">PT</a>
-      </span>
+      <span class="langs" aria-label="Languages"><a href="./" lang="fr" class="cur" aria-current="page">FR</a><a href="en/" lang="en">EN</a><a href="es/" lang="es">ES</a><a href="de/" lang="de">DE</a><a href="it/" lang="it">IT</a><a href="pt/" lang="pt">PT</a></span>
     </div>
     <a class="btn small" href="https://apps.apple.com/app/id6804208154">Télécharger</a>
   </div>
@@ -329,6 +332,7 @@
         Télécharger sur l'App&nbsp;Store
       </a>
       <p class="meta">Gratuit · Essai Premium 7&nbsp;jours (annuel) ou Accès à vie · iPhone &amp; Apple&nbsp;Watch · iOS&nbsp;17+</p>
+      <div class="trust"><span>✓ 1 app au lieu de 2</span><span>✓ Sans compte ni pub</span><span>✓ Données 100 % locales</span><span>✓ Essai 7 j ou À vie</span></div>
     </div>
 
     <div class="stage" role="img" aria-label="Démonstration animée : l'onglet Nutrition se remplit au fil des repas de la journée, et la balance du jour se met à jour.">
@@ -537,6 +541,10 @@
     <div class="head reveal">
       <h2>L'essentiel est gratuit. Premium ajoute l'analyse.</h2>
       <p>Ce que vous enregistrez reste accessible sans payer, sans limite de temps. Premium s'adresse à celles et ceux qui veulent comprendre leur progression.</p>
+    </div>
+    <div class="compare-banner reveal" style="background:var(--card);border:1px solid var(--line);border-radius:1.25rem;padding:1.1rem 1.35rem;margin-bottom:1.4rem;max-width:50rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem">
+      <div style="font-size:.95rem;color:var(--ink-2)"><strong style="color:var(--ink)">1 seule app au lieu de 2 abonnements :</strong> remplace votre appli de musculation et votre compteur de calories pour une fraction du prix.</div>
+      <a class="btn small" href="https://apps.apple.com/app/id6804208154">Essayer 7 jours gratis</a>
     </div>
     <div class="plans reveal">
       <div class="plan">

@@ -67,6 +67,18 @@
   footer{padding:2.5rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   @media (max-width:740px){.links a:not(.langs a){display:none}}
+
+  .langs{display:inline-flex;align-items:center;gap:.2rem;background:var(--bg-2);border:1px solid var(--line);border-radius:999px;padding:.2rem .3rem;font-size:.78rem;font-weight:700}
+  .langs a{padding:.22rem .46rem;border-radius:999px;text-decoration:none;color:var(--ink-2)}
+  .langs a:hover{background:var(--card);color:var(--ink)}
+  .langs a.cur{background:var(--accent);color:var(--on-accent)}
+  .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem;margin-top:1.3rem}
+  .trust span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .78rem;font-size:.82rem;font-weight:600;color:var(--ink-2)}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(13.5rem,1fr));gap:1.1rem;margin-top:2.8rem}
+  .shot{background:var(--card);border:1px solid var(--line);border-radius:1.4rem;padding:.75rem;text-align:center}
+  .shot img{width:100%;height:auto;border-radius:1rem;display:block;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+  .shot figcaption{margin-top:.7rem;font-size:.86rem;font-weight:600;color:var(--ink-2)}
+
 </style>
 </head>
 <body>
@@ -76,7 +88,7 @@
     <div class="links">
       <a href="#features">Funciones</a>
       <a href="#premium">Premium</a>
-      <span class="langs"><a href="../" lang="fr">FR</a> · <a href="../en/" lang="en">EN</a> · <a href="../de/" lang="de">DE</a> · <a href="../it/" lang="it">IT</a> · <a href="../pt/" lang="pt">PT</a></span>
+      <span class="langs" aria-label="Languages"><a href="../" lang="fr">FR</a><a href="../en/" lang="en">EN</a><a href="../es/" lang="es" class="cur" aria-current="page">ES</a><a href="../de/" lang="de">DE</a><a href="../it/" lang="it">IT</a><a href="../pt/" lang="pt">PT</a></span>
     </div>
     <a class="btn small" href="https://apps.apple.com/app/id6804208154">Descargar</a>
   </div>
@@ -89,6 +101,13 @@
     <p class="lead">Pierde grasa o gana músculo sin adivinar: Nutri-Fit reúne tus sesiones de fuerza, tus calorías y la fecha estimada de tu objetivo en iPhone y Apple Watch.</p>
     <a class="btn" href="https://apps.apple.com/app/id6804208154">Descargar en el App&nbsp;Store</a>
     <p class="meta">Gratis · 7 días gratis (anual) o Acceso de por vida · iPhone &amp; Apple&nbsp;Watch · iOS&nbsp;17+</p>
+    <div class="trust"><span>✓ 1 app en lugar de 2</span><span>✓ Sin cuenta ni anuncios</span><span>✓ Datos 100 % locales</span><span>✓ 7 días gratis o De por vida</span></div>
+    <div class="gallery" aria-label="Dentro de la app">
+      <figure class="shot" style="margin:0"><img src="../assets/bilan-sombre.jpg" alt="Balance diario y déficit" loading="lazy"><figcaption>Balance diario y déficit</figcaption></figure>
+      <figure class="shot" style="margin:0"><img src="../assets/seance-sombre.jpg" alt="Sesión guiada en vivo" loading="lazy"><figcaption>Sesión guiada en vivo</figcaption></figure>
+      <figure class="shot" style="margin:0"><img src="../assets/nutrition-sombre.jpg" alt="Diario de comidas y macros" loading="lazy"><figcaption>Diario de comidas y macros</figcaption></figure>
+      <figure class="shot" style="margin:0"><img src="../assets/serie-sombre.jpg" alt="Registro rápido de series" loading="lazy"><figcaption>Registro rápido de series</figcaption></figure>
+    </div>
   </div>
 </header>
 
