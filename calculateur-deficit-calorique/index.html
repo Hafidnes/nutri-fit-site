@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculateur de déficit calorique, TDEE &amp; macros gratuit (sèche, maintien, masse) — Nutri-Fit</title>
+<meta name="description" content="Calcule gratuitement tes calories journalières (MB + TDEE), ton déficit calorique idéal et tes macros (protéines, glucides, lipides) pour la musculation, la sèche ou la prise de masse.">
+<link rel="canonical" href="https://hafidnes.github.io/nutri-fit-site/calculateur-deficit-calorique/">
+<meta property="og:title" content="Calculateur de déficit calorique &amp; macros gratuit — Nutri-Fit">
+<meta property="og:description" content="Calcule ton métabolisme de base (Mifflin-St Jeor), ton TDEE, ton déficit calorique et tes macros en 10 secondes.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://hafidnes.github.io/nutri-fit-site/calculateur-deficit-calorique/">
+<meta property="og:image" content="https://hafidnes.github.io/nutri-fit-site/assets/bilan-sombre.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculateur de déficit calorique &amp; macros gratuit — Nutri-Fit">
+<meta name="twitter:description" content="Simule tes calories et macros exactes pour sécher, maintenir ou prendre du muscle.">
+<meta name="twitter:image" content="https://hafidnes.github.io/nutri-fit-site/assets/bilan-sombre.jpg">
+<meta name="apple-itunes-app" content="app-id=6804208154">
+<link rel="icon" href="../assets/touch-icon.png">
+<link rel="apple-touch-icon" href="../assets/touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Calculateur de déficit calorique & macros Nutri-Fit","url":"https://hafidnes.github.io/nutri-fit-site/calculateur-deficit-calorique/","applicationCategory":"HealthApplication","operatingSystem":"Web","inLanguage":"fr","isAccessibleForFree":true,"description":"Calculateur gratuit de métabolisme de base (Mifflin-St Jeor), TDEE, déficit calorique et répartition protéines/glucides/lipides.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Abdelhafid Younes"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quel déficit calorique choisir pour sécher sans perdre de muscle ?","acceptedAnswer":{"@type":"Answer","text":"Un déficit modéré de 300 à 500 kcal par jour (soit environ 15 à 20 % sous ton TDEE) permet une perte durable de 0,3 à 0,5 kg par semaine tout en préservant ta force et ta masse musculaire grâce à un apport élevé en protéines (1,8 à 2,2 g/kg)."}},{"@type":"Question","name":"Comment est calculé le TDEE (dépense énergétique totale) ?","acceptedAnswer":{"@type":"Answer","text":"Le calculateur utilise la formule de Mifflin-St Jeor pour estimer le métabolisme de base (MB), puis le multiplie par un facteur d’activité (de 1,2 pour sédentaire jusqu’à 1,9 pour un entraînement très intense)."}},{"@type":"Question","name":"Combien de protéines par jour en musculation ?","acceptedAnswer":{"@type":"Answer","text":"En musculation, la fourchette de référence est de 1,8 à 2,2 g de protéines par kilo de poids de corps en sèche, et 1,6 à 2,0 g/kg en maintien ou prise de masse."}},{"@type":"Question","name":"Comment suivre facilement ses calories et ses séances sur iPhone ?","acceptedAnswer":{"@type":"Answer","text":"L’application iOS Nutri-Fit réunit dans une seule interface ton carnet de musculation, ton déficit calorique, le scan de codes-barres, la projection d’objectif datée et le suivi Apple Watch — sans créer de compte."}}]}]}</script>
+<style>
+  :root{
+    color-scheme: dark light;
+    --bg:#0c0f0d; --card:#141a16; --soft:#1c241e; --ink:#f3f7f4; --ink-2:#b7c4ba; --muted:#87968b;
+    --line:#253128; --volt:#c8ff2e; --volt-ink:#0c1406; --ok:#34c759; --blue:#5aa2ff; --amber:#ffb020;
+    --shadow:0 24px 60px -28px rgba(0,0,0,.85);
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#f6f8f6; --card:#ffffff; --soft:#edf2ee; --ink:#0f1712; --ink-2:#445249; --muted:#637368;
+           --line:#d9e2dc; --volt:#6da800; --volt-ink:#ffffff; --shadow:0 20px 50px -28px rgba(15,23,18,.22); }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--volt)}
+  .wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
+
+  nav{position:sticky;top:0;z-index:20;backdrop-filter:saturate(1.6) blur(18px);-webkit-backdrop-filter:saturate(1.6) blur(18px);
+    background:color-mix(in srgb,var(--bg) 84%,transparent);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:1.2rem;height:3.75rem}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.1rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+  .brand img{width:32px;height:32px;border-radius:8px}
+  nav .links{display:flex;gap:1.25rem;margin-left:auto}
+  nav .links a{color:var(--ink-2);text-decoration:none;font-size:.93rem;font-weight:550}
+  nav .links a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--volt);
+    color:var(--volt-ink);text-decoration:none;font-weight:800;border-radius:999px;padding:.74rem 1.35rem;font-size:.95rem;
+    transition:transform .2s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn.small{padding:.48rem 1rem;font-size:.88rem}
+
+  header.hero{padding:2.6rem 0 1.6rem}
+  .eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--volt);margin-bottom:.6rem}
+  h1{font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.08;letter-spacing:-.035em;margin:0 0 .85rem;font-weight:850}
+  .lead{font-size:1.06rem;color:var(--ink-2);max-width:44rem;margin:0}
+
+  .calc-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:1.5rem;align-items:start;margin:1.5rem 0 2.5rem}
+  @media (max-width:840px){ .calc-grid{grid-template-columns:1fr} nav .links{display:none} }
+
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:1.25rem;padding:1.5rem;box-shadow:var(--shadow)}
+  .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-bottom:1.15rem}
+  .seg.two{grid-template-columns:1fr 1fr}
+  .seg button{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:.75rem;padding:.6rem .7rem;
+    font:700 .88rem/1.15 -apple-system,sans-serif;cursor:pointer;transition:all .15s ease}
+  .seg button[aria-pressed="true"]{background:var(--volt);border-color:var(--volt);color:var(--volt-ink)}
+
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  @media (max-width:520px){ .fields{grid-template-columns:1fr} }
+  .field{display:flex;flex-direction:column;gap:.35rem}
+  .field.full{grid-column:1 / -1}
+  label{font-size:.85rem;font-weight:650;color:var(--ink-2)}
+  .input-wrap{position:relative;display:flex;align-items:center}
+  input[type="number"], select{
+    width:100%;padding:.72rem .85rem;border-radius:.75rem;border:1px solid var(--line);background:var(--bg);
+    color:var(--ink);font:600 1rem/1.2 -apple-system,sans-serif;font-variant-numeric:tabular-nums
+  }
+  input:focus, select:focus{outline:2px solid var(--volt);border-color:transparent}
+  .unit{position:absolute;right:.85rem;color:var(--muted);font-weight:700;font-size:.86rem;pointer-events:none}
+  .has-unit input{padding-right:2.8rem}
+
+  .result-hero{border-radius:1rem;padding:1.25rem;margin-bottom:1rem;background:color-mix(in srgb,var(--volt) 14%,var(--soft));border:1px solid color-mix(in srgb,var(--volt) 35%,transparent)}
+  .result-hero .k{font-size:.8rem;font-weight:750;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-2)}
+  .result-hero .v{font-size:clamp(2.1rem,4vw,2.8rem);font-weight:900;letter-spacing:-.03em;color:var(--volt);font-variant-numeric:tabular-nums;margin:.15rem 0}
+  .result-hero .sub{font-size:.9rem;color:var(--ink-2)}
+
+  .macros{display:grid;grid-template-columns:repeat(3,1fr);gap:.65rem;margin-bottom:1rem}
+  .macro{background:var(--soft);border-radius:.85rem;padding:.8rem .85rem;border-top:3px solid var(--volt)}
+  .macro.c{border-top-color:var(--blue)}
+  .macro.f{border-top-color:var(--amber)}
+  .macro .k{font-size:.76rem;color:var(--muted);font-weight:700;text-transform:uppercase}
+  .macro .v{font-size:1.3rem;font-weight:850;font-variant-numeric:tabular-nums;margin:.15rem 0}
+  .macro .s{font-size:.76rem;color:var(--ink-2)}
+
+  .breakdown{border-top:1px solid var(--line);padding-top:.85rem;display:flex;flex-direction:column;gap:.45rem;font-size:.9rem}
+  .breakdown .row{display:flex;justify-content:space-between;gap:1rem;color:var(--ink-2)}
+  .breakdown .row b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+  .cta-box{margin-top:1.2rem;padding:1.1rem;border-radius:1rem;background:var(--soft);border:1px solid color-mix(in srgb,var(--volt) 35%,var(--line))}
+  .cta-box .tag{display:inline-block;font-size:.73rem;font-weight:850;letter-spacing:.05em;text-transform:uppercase;
+    background:var(--volt);color:var(--volt-ink);padding:.22rem .55rem;border-radius:999px;margin-bottom:.45rem}
+  .cta-box p{margin:.25rem 0 .85rem;font-size:.91rem;color:var(--ink-2)}
+
+  section.seo{margin:2.5rem 0 3.5rem}
+  section.seo h2{font-size:1.5rem;letter-spacing:-.025em;margin:2rem 0 .75rem}
+  section.seo p{color:var(--ink-2)}
+  .faq{display:grid;gap:.85rem;margin-top:1rem}
+  details{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1rem 1.15rem}
+  summary{cursor:pointer;font-weight:700;color:var(--ink)}
+  details p{margin:.6rem 0 0;font-size:.94rem}
+
+  footer{border-top:1px solid var(--line);padding:1.75rem 0;color:var(--muted);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center}
+  footer a{color:var(--ink-2);text-decoration:none}
+  footer .sp{flex:1}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/icon.png" alt="Nutri-Fit" width="32" height="32">Nutri-Fit</a>
+    <div class="links">
+      <a href="../#balance">La balance</a>
+      <a href="../#seances">Séances</a>
+      <a href="../#nutrition">Nutrition</a>
+      <a href="./" aria-current="page" style="color:var(--ink);font-weight:700">Calculateur déficit</a>
+    </div>
+    <a class="btn small" href="https://apps.apple.com/app/id6804208154">App Store</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Outil gratuit musculation &amp; nutrition</span>
+    <h1>Calculateur de déficit calorique, TDEE &amp; macros</h1>
+    <p class="lead">Estime en 10 secondes ton métabolisme de base (Mifflin-St Jeor), ta dépense journalière (TDEE) et ta cible exacte de protéines, glucides et lipides pour 2027.</p>
+  </header>
+
+  <section class="calc-grid" aria-label="Calculateur de déficit calorique et macros">
+    <div class="panel">
+      <label style="display:block;margin-bottom:.4rem">Objectif</label>
+      <div class="seg" role="group" aria-label="Objectif">
+        <button type="button" data-goal="cut" aria-pressed="true">Sèche (−400 kcal)</button>
+        <button type="button" data-goal="maintain" aria-pressed="false">Maintien</button>
+        <button type="button" data-goal="bulk" aria-pressed="false">Masse (+250 kcal)</button>
+      </div>
+
+      <label style="display:block;margin-bottom:.4rem">Profil physiologique</label>
+      <div class="seg two" role="group" aria-label="Sexe">
+        <button type="button" data-sex="m" aria-pressed="true">Homme</button>
+        <button type="button" data-sex="f" aria-pressed="false">Femme</button>
+      </div>
+
+      <div class="fields">
+        <div class="field">
+          <label for="age">Âge</label>
+          <div class="input-wrap has-unit">
+            <input id="age" type="number" min="16" max="85" value="30">
+            <span class="unit">ans</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="weight">Poids actuel</label>
+          <div class="input-wrap has-unit">
+            <input id="weight" type="number" min="35" max="200" step="0.5" value="78">
+            <span class="unit">kg</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="height">Taille</label>
+          <div class="input-wrap has-unit">
+            <input id="height" type="number" min="130" max="225" value="178">
+            <span class="unit">cm</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="delta">Ajustement calorique</label>
+          <div class="input-wrap has-unit">
+            <input id="delta" type="number" min="-1000" max="800" step="50" value="-400">
+            <span class="unit">kcal</span>
+          </div>
+        </div>
+        <div class="field full">
+          <label for="activity">Niveau d’activité &amp; entraînement</label>
+          <select id="activity">
+            <option value="1.2">Sédentaire (peu ou pas de sport)</option>
+            <option value="1.375">Léger (1 à 2 séances / semaine)</option>
+            <option value="1.55" selected>Modéré (3 à 4 séances musculation / semaine)</option>
+            <option value="1.725">Élevé (5 à 6 séances / semaine)</option>
+            <option value="1.9">Très intense (métier physique + sport quotidien)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="result-hero">
+        <div class="k">Objectif calorique journalier</div>
+        <div class="v" id="targetKcal">2 310 kcal</div>
+        <div class="sub" id="paceNote">Rythme estimé : −0,36 kg / semaine (déficit durable).</div>
+      </div>
+
+      <div class="macros">
+        <div class="macro">
+          <div class="k">Protéines</div>
+          <div class="v" id="protG">156 g</div>
+          <div class="s" id="protNote">2,0 g/kg</div>
+        </div>
+        <div class="macro c">
+          <div class="k">Glucides</div>
+          <div class="v" id="carbG">256 g</div>
+          <div class="s" id="carbNote">Énergie séances</div>
+        </div>
+        <div class="macro f">
+          <div class="k">Lipides</div>
+          <div class="v" id="fatG">70 g</div>
+          <div class="s" id="fatNote">0,9 g/kg</div>
+        </div>
+      </div>
+
+      <div class="breakdown">
+        <div class="row"><span>Métabolisme de base (MB)</span><b id="bmrVal">1 748 kcal</b></div>
+        <div class="row"><span>Dépense de maintien (TDEE)</span><b id="tdeeVal">2 710 kcal</b></div>
+        <div class="row"><span>Écart quotidien visé</span><b id="deltaVal">−400 kcal / jour</b></div>
+      </div>
+
+      <div class="cta-box">
+        <span class="tag">Objectif 2027 · 14 jours gratuits</span>
+        <p><strong>Suis cette cible au quotidien sur iPhone &amp; Apple Watch</strong> avec Nutri-Fit : carnet de musculation, scan code-barres, projection d’objectif datée et zéro compte requis.</p>
+        <a class="btn" href="https://apps.apple.com/app/id6804208154">Essayer Nutri-Fit gratuitement</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo">
+    <h2>Questions fréquentes sur le déficit calorique &amp; les macros</h2>
+    <div class="faq">
+      <details open>
+        <summary>Quel déficit calorique choisir pour sécher sans perdre de muscle ?</summary>
+        <p>Un déficit de <strong>300 à 500 kcal/jour</strong> (environ 15 à 20 % sous ton TDEE) permet de perdre 0,3 à 0,5 kg par semaine tout en maintenant tes charges en musculation et un apport protéique élevé (1,8 à 2,2 g/kg).</p>
+      </details>
+      <details>
+        <summary>Pourquoi associer suivi des séances et suivi calorique ?</summary>
+        <p>Le poids sur la balance fluctue chaque jour (eau, glycogène). En suivant tes séances et ton apport calorique au même endroit dans <a href="../">Nutri-Fit</a>, tu vois immédiatement si ta force reste stable pendant ta sèche ou progresse en prise de masse.</p>
+      </details>
+      <details>
+        <summary>Quand ajuster ses calories ?</summary>
+        <p>Garde la même cible pendant 2 semaines, observe ta moyenne de poids hebdomadaire, puis ajuste par paliers de 150 à 200 kcal si la tendance stagne.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="../">Accueil Nutri-Fit</a>
+    <a href="../privacy/">Politique de confidentialité</a>
+    <a href="mailto:abdelhafid.younes@gmail.com">Contact</a>
+    <span class="sp"></span>
+    <span>© 2026 Abdelhafid Younes</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  let sex = "m", goal = "cut";
+  const $ = (id) => document.getElementById(id);
+  const ageEl = $("age"), wEl = $("weight"), hEl = $("height"), dEl = $("delta"), actEl = $("activity");
+
+  function fmt(n){ return Math.round(n).toLocaleString("fr-FR"); }
+
+  function update(){
+    const age = Math.max(15, Math.min(90, parseFloat(ageEl.value) || 30));
+    const w = Math.max(35, Math.min(220, parseFloat(wEl.value) || 75));
+    const h = Math.max(130, Math.min(230, parseFloat(hEl.value) || 175));
+    const act = parseFloat(actEl.value) || 1.55;
+    const delta = parseFloat(dEl.value) || 0;
+
+    const bmr = 10 * w + 6.25 * h - 5 * age + (sex === "m" ? 5 : -161);
+    const tdee = bmr * act;
+    const target = Math.max(1200, tdee + delta);
+
+    const protPerKg = goal === "cut" ? 2.0 : (goal === "bulk" ? 1.8 : 1.9);
+    const fatPerKg = goal === "cut" ? 0.85 : 0.95;
+    const prot = Math.round(w * protPerKg);
+    const fat = Math.round(w * fatPerKg);
+    const remKcal = Math.max(0, target - prot * 4 - fat * 9);
+    const carbs = Math.round(remKcal / 4);
+
+    $("targetKcal").textContent = fmt(target) + " kcal";
+    $("bmrVal").textContent = fmt(bmr) + " kcal";
+    $("tdeeVal").textContent = fmt(tdee) + " kcal";
+    $("deltaVal").textContent = (delta > 0 ? "+" : "") + fmt(delta) + " kcal / jour";
+
+    const weeklyKg = (delta * 7) / 7700;
+    if (Math.abs(delta) < 50) {
+      $("paceNote").textContent = "Maintien du poids : idéal pour recomposition corporelle.";
+    } else if (delta < 0) {
+      $("paceNote").textContent = "Rythme estimé : " + weeklyKg.toFixed(2).replace(".", ",") + " kg / semaine (déficit maîtrisé).";
+    } else {
+      $("paceNote").textContent = "Rythme estimé : +" + weeklyKg.toFixed(2).replace(".", ",") + " kg / semaine (prise de masse propre).";
+    }
+
+    $("protG").textContent = prot + " g";
+    $("protNote").textContent = protPerKg.toFixed(1).replace(".", ",") + " g/kg";
+    $("carbG").textContent = carbs + " g";
+    $("fatG").textContent = fat + " g";
+    $("fatNote").textContent = fatPerKg.toFixed(2).replace(".", ",") + " g/kg";
+  }
+
+  document.querySelectorAll("[data-goal]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      goal = btn.dataset.goal;
+      document.querySelectorAll("[data-goal]").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+      dEl.value = goal === "cut" ? -400 : (goal === "bulk" ? 250 : 0);
+      update();
+    });
+  });
+
+  document.querySelectorAll("[data-sex]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      sex = btn.dataset.sex;
+      document.querySelectorAll("[data-sex]").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+      update();
+    });
+  });
+
+  [ageEl, wEl, hEl, dEl, actEl].forEach(el => el.addEventListener("input", update));
+  update();
+})();
+</script>
+</body>
+</html>
